@@ -1,0 +1,220 @@
+﻿.support-page {
+    background: #000000;
+    color: #DEDAD6;
+}
+
+.support-page main {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 32px;
+}
+
+.support-page .hero {
+    background: #000000;
+    text-align: center;
+    padding: 64px 20px;
+    border: none;
+}
+
+.support-page .hero h1 {
+    font-size: clamp(36px, 5vw, 60px);
+    color: #DEDAD6;
+    margin: 16px 0;
+}
+
+.support-page .hero p {
+    max-width: 720px;
+    margin: 16px auto;
+    line-height: 1.7;
+}
+
+.support-page section {
+    margin: 0;
+    padding: 48px 0;
+    border-top: 1px solid #252525;
+}
+
+.support-page section > h2 {
+    text-align: center;
+    font-size: 30px;
+    color: #DEDAD6;
+    margin-bottom: 24px;
+}
+
+.support-page #membership-status {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.support-page section:has(.tier) > .grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    align-items: stretch;
+}
+
+.support-page .tier {
+    --tier-color: #B87333;
+    display: flex;
+    flex-direction: column;
+    background: #0D0D0D;
+    border: 1px solid #292929;
+    border-top: 3px solid var(--tier-color);
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: none;
+    min-width: 0;
+}
+
+.support-page .tier:nth-child(2) {
+    --tier-color: #DEDAD6;
+}
+
+.support-page .tier:nth-child(3) {
+    --tier-color: #F4A261;
+}
+
+.support-page .tier:nth-child(4) {
+    --tier-color: #D4AF37;
+}
+
+.support-page .tier .body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 24px 20px;
+}
+
+.support-page .tier h3 {
+    color: var(--tier-color);
+    font-size: 20px;
+    text-align: center;
+    min-height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+}
+
+.support-page .tier .price {
+    color: #DEDAD6;
+    font-size: 42px;
+    font-weight: 600;
+    text-align: center;
+    margin: 12px 0 24px;
+}
+
+.support-page .tier .price small {
+    color: #999999;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.support-page .tier ul {
+    list-style: none;
+    padding: 20px 0;
+    margin: 0 0 24px;
+    border-top: 1px solid #292929;
+    flex: 1;
+}
+
+.support-page .tier li {
+    position: relative;
+    padding-left: 20px;
+    margin-bottom: 14px;
+    color: #C8C5C2;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.support-page .tier li::before {
+    content: "\2713";
+    color: var(--tier-color);
+    position: absolute;
+    left: 0;
+}
+
+.support-page .tier .button {
+    margin-top: auto;
+    border: 1px solid var(--tier-color);
+    background: transparent;
+    color: var(--tier-color);
+    text-align: center;
+    padding: 12px 8px;
+    border-radius: 4px;
+    font-size: 13px;
+    box-shadow: none;
+}
+
+.support-page .tier .button:hover {
+    background: var(--tier-color);
+    color: #000000;
+}
+
+.support-page .hero .button {
+    background: #F4A261;
+    color: #000000;
+    border: 1px solid #F4A261;
+    border-radius: 4px;
+    padding: 14px 28px;
+    box-shadow: none;
+}
+
+.support-page .milestone {
+    display: grid;
+    grid-template-columns: 120px 1fr;
+    align-items: center;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 18px 12px;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #222222;
+    border-radius: 0;
+}
+
+.support-page .milestone strong {
+    color: #F4A261;
+    font-size: 20px;
+}
+
+.support-page section:not(:has(.tier)) .panel {
+    background: #080808;
+    border: 1px solid #252525;
+    border-radius: 4px;
+    padding: 24px;
+    box-shadow: none;
+}
+
+.support-page .muted {
+    color: #AAAAAA;
+}
+
+.support-page footer {
+    background: #000000;
+    border-top: 1px solid #252525;
+}
+
+@media (max-width: 1100px) {
+    .support-page section:has(.tier) > .grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .support-page main {
+        padding: 16px;
+    }
+
+    .support-page .hero {
+        padding: 40px 8px;
+    }
+
+    .support-page section:has(.tier) > .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .support-page .milestone {
+        grid-template-columns: 90px 1fr;
+    }
+}
