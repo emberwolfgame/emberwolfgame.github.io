@@ -1,0 +1,273 @@
+/* EMBERWOLF INDIVIDUAL PATCH NOTES */
+
+.ew-patch {
+    --patch-orange: #F4A261;
+    --patch-ivory: #DEDAD6;
+    --patch-muted: #AAAAAA;
+    --patch-border: #292929;
+
+    display: block;
+    width: 100%;
+    max-width: 1000px;
+    padding: 40px 32px 0;
+    margin: 0 auto;
+    background: #000000;
+    color: var(--patch-ivory);
+    box-sizing: border-box;
+}
+
+.ew-patch * {
+    box-sizing: border-box;
+}
+
+.ew-patch .patch-back {
+    color: var(--patch-orange);
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.ew-patch .patch-hero {
+    text-align: center;
+    padding: 70px 0 48px;
+    border-bottom: 1px solid var(--patch-border);
+}
+
+.ew-patch .patch-eyebrow {
+    color: var(--patch-orange);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    margin: 0 0 24px;
+}
+
+.ew-patch .patch-hero h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(30px, 5vw, 58px);
+    font-weight: 400;
+    line-height: 1.2;
+    overflow-wrap: anywhere;
+    color: var(--patch-ivory);
+    margin: 0 0 20px;
+}
+
+.ew-patch .patch-title {
+    color: var(--patch-ivory);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(22px, 4vw, 34px);
+    margin: 0 0 24px;
+}
+
+.ew-patch .patch-meta,
+.ew-patch .patch-tags {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    font-size: 12px;
+    color: var(--patch-muted);
+}
+
+.ew-patch .patch-tags {
+    margin-top: 24px;
+}
+
+.ew-patch .patch-tags span {
+    border: 1px solid #444444;
+    border-radius: 3px;
+    padding: 8px 12px;
+}
+
+.ew-patch section {
+    display: block;
+    margin: 0;
+    padding: 40px 0;
+    background: transparent;
+    border: 0;
+    border-bottom: 1px solid var(--patch-border);
+}
+
+.ew-patch section h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(24px, 4vw, 34px);
+    font-weight: 400;
+    color: var(--patch-ivory);
+    margin: 0 0 24px;
+}
+
+.ew-patch section p,
+.ew-patch section li {
+    font-size: 15px;
+    line-height: 1.9;
+    color: var(--patch-muted);
+    overflow-wrap: anywhere;
+}
+
+.ew-patch .patch-availability-note {
+    font-size: 12px;
+    color: #999999;
+}
+
+.ew-patch .patch-compatibility {
+    padding: 30px;
+    margin: 32px 0;
+    background: #080808;
+    border: 1px solid #444444;
+    border-radius: 4px;
+}
+
+.ew-patch .patch-warning {
+    color: #E1BD75;
+    background: #100D08;
+    border-left: 2px solid #E1BD75;
+    padding: 16px 20px;
+    margin: 0 0 24px;
+}
+
+.ew-patch .patch-compatibility dl {
+    margin: 0;
+}
+
+.ew-patch .patch-compatibility dl > div {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    padding: 15px 0;
+    border-top: 1px solid var(--patch-border);
+}
+
+.ew-patch .patch-compatibility dt,
+.ew-patch .patch-compatibility dd {
+    font-size: 13px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.ew-patch .patch-compatibility dt {
+    color: var(--patch-muted);
+}
+
+.ew-patch .patch-compatibility dd {
+    color: var(--patch-ivory);
+    text-align: right;
+}
+
+.ew-patch .patch-change-group {
+    background: #080808;
+    border: 1px solid var(--patch-border);
+    border-radius: 4px;
+    margin: 0 0 16px;
+    padding: 22px;
+}
+
+.ew-patch .patch-change-group summary {
+    color: var(--patch-ivory);
+    cursor: pointer;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 22px;
+    line-height: 1.5;
+}
+
+.ew-patch .patch-change-group summary:hover {
+    color: var(--patch-orange);
+}
+
+.ew-patch .patch-change-count {
+    float: right;
+    color: var(--patch-muted);
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    padding-top: 5px;
+}
+
+.ew-patch .patch-change-group ul {
+    margin: 20px 0 0;
+    padding: 20px 0 0 24px;
+    border-top: 1px solid var(--patch-border);
+}
+
+.ew-patch .patch-change-group li {
+    margin-bottom: 12px;
+}
+
+.ew-patch .patch-change-group li:last-child {
+    margin-bottom: 0;
+}
+
+.ew-patch .patch-change-group li::marker {
+    color: var(--patch-orange);
+}
+
+.ew-patch .patch-actions,
+.ew-patch #patch-pagination {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 20px;
+}
+
+.ew-patch .patch-actions a,
+.ew-patch #patch-pagination a,
+.ew-patch .patch-share button {
+    display: inline-block;
+    padding: 12px 20px;
+    border: 1px solid #444444;
+    border-radius: 4px;
+    background: transparent;
+    color: var(--patch-orange);
+    font: inherit;
+    font-size: 13px;
+    line-height: 1.6;
+    text-decoration: none;
+    cursor: pointer;
+    box-shadow: none;
+    overflow-wrap: anywhere;
+}
+
+.ew-patch .patch-actions a:hover,
+.ew-patch #patch-pagination a:hover,
+.ew-patch .patch-share button:hover {
+    border-color: var(--patch-orange);
+}
+
+.ew-patch :is(a, button, summary):focus-visible {
+    outline: 2px solid var(--patch-orange);
+    outline-offset: 4px;
+}
+
+@media (max-width: 580px) {
+
+    .ew-patch {
+        padding: 24px 16px 0;
+    }
+
+    .ew-patch .patch-hero {
+        padding: 48px 0 32px;
+    }
+
+    .ew-patch section {
+        padding: 32px 0;
+    }
+
+    .ew-patch .patch-compatibility,
+    .ew-patch .patch-change-group {
+        padding: 20px;
+    }
+
+    .ew-patch .patch-compatibility dl > div {
+        grid-template-columns: 1fr;
+        gap: 6px;
+    }
+
+    .ew-patch .patch-compatibility dd {
+        text-align: left;
+    }
+
+    .ew-patch .patch-change-group summary {
+        font-size: 18px;
+    }
+
+    .ew-patch .patch-actions,
+    .ew-patch #patch-pagination {
+        flex-direction: column;
+    }
+}

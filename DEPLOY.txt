@@ -1,4 +1,0 @@
-Emberwolf static website — deployment
-Extract the ZIP into a new folder. Run the provided PowerShell commands in chat. Existing README is preserved.
-config.js: set discordInvite to a verified permanent server invite. Set membershipsLive to true only after Ko-fi tiers are published and benefits tested. Add consenting public display names only to the founder arrays. No payment credentials belong in this repository.
-GitHub Pages: Settings > Pages > Deploy from a branch > main > / (root).

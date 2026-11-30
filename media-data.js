@@ -1,0 +1,170 @@
+window.EMBERWOLF_MEDIA = {
+    "schemaVersion":  1,
+    "categories":  [
+                       "Gameplay",
+                       "Development",
+                       "Concept Art",
+                       "Branding",
+                       "Promotional",
+                       "Videos"
+                   ],
+    "authenticityLabels":  [
+                               "Gameplay Screenshot",
+                               "Gameplay Footage",
+                               "Work in Progress",
+                               "Prototype Screenshot",
+                               "Prototype Footage",
+                               "UI Concept",
+                               "Concept Art",
+                               "Official Branding",
+                               "Official Promotional Asset",
+                               "Official Trailer",
+                               "Development Showcase"
+                           ],
+    "assets":  [
+                   {
+                       "id":  "official-emberwolf-logo",
+                       "title":  "Official Emberwolf Logo",
+                       "description":  "The official Emberwolf brand identity and tagline.",
+                       "category":  "Branding",
+                       "authenticity":  "Official Branding",
+                       "type":  "image",
+                       "source":  "assets/media/branding/official-emberwolf-logo.webp",
+                       "thumbnail":  "assets/media/thumbnails/official-emberwolf-logo.webp",
+                       "date":  "2026-11-29",
+                       "updated":  null,
+                       "buildVersion":  "",
+                       "width":  1400,
+                       "height":  700,
+                       "alt":  "Official Emberwolf logo and wordmark.",
+                       "downloadable":  true,
+                       "featured":  true,
+                       "tags":  [
+                                    "Emberwolf",
+                                    "Logo",
+                                    "Branding"
+                                ],
+                       "status":  "published"
+                   },
+                   {
+                       "id":  "official-emberwolf-icon",
+                       "title":  "Official Emberwolf Icon",
+                       "description":  "The official compact icon representing Emberwolf.",
+                       "category":  "Branding",
+                       "authenticity":  "Official Branding",
+                       "type":  "image",
+                       "source":  "assets/media/branding/official-emberwolf-icon.webp",
+                       "thumbnail":  "assets/media/thumbnails/official-emberwolf-icon.webp",
+                       "date":  "2026-11-29",
+                       "updated":  null,
+                       "buildVersion":  "",
+                       "width":  256,
+                       "height":  256,
+                       "alt":  "Official Emberwolf game icon.",
+                       "downloadable":  true,
+                       "featured":  false,
+                       "tags":  [
+                                    "Emberwolf",
+                                    "Icon",
+                                    "Branding"
+                                ],
+                       "status":  "published"
+                   },
+                   {
+                       "id":  "ember-supporter",
+                       "title":  "Ember Supporter",
+                       "description":  "Official promotional graphic for the Ember Supporter membership tier.",
+                       "category":  "Promotional",
+                       "authenticity":  "Official Promotional Asset",
+                       "type":  "image",
+                       "source":  "assets/media/promotional/ember-supporter.webp",
+                       "thumbnail":  "assets/media/thumbnails/ember-supporter.webp",
+                       "date":  "2026-11-29",
+                       "updated":  null,
+                       "buildVersion":  "",
+                       "width":  1400,
+                       "height":  700,
+                       "alt":  "Emberwolf Ember Supporter membership graphic.",
+                       "downloadable":  true,
+                       "featured":  false,
+                       "tags":  [
+                                    "Founder Program",
+                                    "Supporter",
+                                    "Ko-fi"
+                                ],
+                       "status":  "published"
+                   },
+                   {
+                       "id":  "hearthkeeper",
+                       "title":  "Hearthkeeper",
+                       "description":  "Official promotional graphic for the Hearthkeeper membership tier.",
+                       "category":  "Promotional",
+                       "authenticity":  "Official Promotional Asset",
+                       "type":  "image",
+                       "source":  "assets/media/promotional/hearthkeeper.webp",
+                       "thumbnail":  "assets/media/thumbnails/hearthkeeper.webp",
+                       "date":  "2026-11-29",
+                       "updated":  null,
+                       "buildVersion":  "",
+                       "width":  1774,
+                       "height":  887,
+                       "alt":  "Emberwolf Hearthkeeper membership graphic.",
+                       "downloadable":  true,
+                       "featured":  false,
+                       "tags":  [
+                                    "Founder Program",
+                                    "Hearthkeeper",
+                                    "Ko-fi"
+                                ],
+                       "status":  "published"
+                   },
+                   {
+                       "id":  "founding-adventurer",
+                       "title":  "Founding Adventurer",
+                       "description":  "Official promotional graphic for the Founding Adventurer membership tier.",
+                       "category":  "Promotional",
+                       "authenticity":  "Official Promotional Asset",
+                       "type":  "image",
+                       "source":  "assets/media/promotional/founding-adventurer.webp",
+                       "thumbnail":  "assets/media/thumbnails/founding-adventurer.webp",
+                       "date":  "2026-11-29",
+                       "updated":  null,
+                       "buildVersion":  "",
+                       "width":  1400,
+                       "height":  700,
+                       "alt":  "Emberwolf Founding Adventurer membership graphic.",
+                       "downloadable":  true,
+                       "featured":  false,
+                       "tags":  [
+                                    "Founder Program",
+                                    "Adventurer",
+                                    "Ko-fi"
+                                ],
+                       "status":  "published"
+                   },
+                   {
+                       "id":  "legacy-founder",
+                       "title":  "Legacy Founder",
+                       "description":  "Official promotional graphic for the Legacy Founder membership tier.",
+                       "category":  "Promotional",
+                       "authenticity":  "Official Promotional Asset",
+                       "type":  "image",
+                       "source":  "assets/media/promotional/legacy-founder.webp",
+                       "thumbnail":  "assets/media/thumbnails/legacy-founder.webp",
+                       "date":  "2026-11-29",
+                       "updated":  null,
+                       "buildVersion":  "",
+                       "width":  1400,
+                       "height":  700,
+                       "alt":  "Emberwolf Legacy Founder membership graphic.",
+                       "downloadable":  true,
+                       "featured":  false,
+                       "tags":  [
+                                    "Founder Program",
+                                    "Legacy",
+                                    "Ko-fi"
+                                ],
+                       "status":  "published"
+                   }
+               ]
+};

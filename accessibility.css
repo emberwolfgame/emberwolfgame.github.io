@@ -1,0 +1,169 @@
+/*
+    EMBERWOLF
+    Shared Accessibility Foundation
+    Phase 15C
+*/
+
+/* KEYBOARD FOCUS */
+
+:where(
+    a[href],
+    button,
+    input,
+    select,
+    textarea,
+    summary,
+    [tabindex],
+    [role="button"]
+):focus-visible {
+    outline: 2px solid #F4A261;
+    outline-offset: 4px;
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html,
+    body {
+        scroll-behavior: auto !important;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-delay: 0ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        transition-delay: 0ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* WINDOWS HIGH CONTRAST / FORCED COLORS */
+
+@media (forced-colors: active) {
+
+    :where(
+        a[href],
+        button,
+        input,
+        select,
+        textarea,
+        summary,
+        [tabindex],
+        [role="button"]
+    ):focus-visible {
+        outline: 2px solid Highlight !important;
+        outline-offset: 4px;
+    }
+
+    main a[href] {
+        text-decoration: underline;
+    }
+
+    :where(
+        button,
+        input,
+        select,
+        textarea,
+        [role="button"]
+    ) {
+        border: 1px solid ButtonText;
+    }
+
+    :where(button, [role="button"])[aria-pressed="true"],
+    :where(button, [role="button"])[aria-selected="true"] {
+        outline: 2px solid Highlight;
+        outline-offset: 2px;
+    }
+
+    :where(button, input, select, textarea):disabled,
+    [aria-disabled="true"] {
+        color: GrayText;
+    }
+
+    details.faq-item,
+    dialog,
+    [role="dialog"] {
+        border: 1px solid CanvasText;
+    }
+
+    .ew-faq .faq-toggle::before,
+    .ew-faq .faq-toggle::after {
+        background: ButtonText;
+        forced-color-adjust: none;
+    }
+
+    .ew-founders .founder-emblem {
+        color: CanvasText;
+    }
+}
+
+/* BEGIN EW TOUCH TARGETS */
+
+/*
+    Main content can receive skip-link focus without
+    becoming an additional sequential Tab stop.
+*/
+
+main[tabindex="-1"]:focus-visible {
+    outline: 2px solid #F4A261;
+    outline-offset: -2px;
+}
+
+/*
+    Mobile touch targets.
+    Preserve compact desktop presentation.
+*/
+
+@media (max-width: 850px) {
+
+    .ew-header a[aria-label="Emberwolf home"],
+    .ew-footer .ew-footer-brand a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        max-width: 100%;
+    }
+
+    .ew-footer .ew-footer-links a {
+        display: flex;
+        align-items: center;
+        min-height: 44px;
+        max-width: 100%;
+    }
+
+    main button:not([hidden]),
+    main input:not([type="hidden"]),
+    main select,
+    main summary {
+        min-height: 44px;
+        min-width: 44px;
+    }
+
+    .ew-faq .faq-related a,
+    .ew-faq .faq-permalink {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        min-width: 44px;
+        max-width: 100%;
+    }
+
+    .ew-features a[href^="#"],
+    .ew-world a[href^="#"] {
+        min-height: 44px;
+        min-width: 44px;
+    }
+
+    main a[download] {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        min-width: 44px;
+    }
+}
+
+/* END EW TOUCH TARGETS */

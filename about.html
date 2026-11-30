@@ -1,1 +1,552 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>About the game | Emberwolf</title><meta name="description" content="Explore the vision behind Emberwolf."><link rel="icon" href="assets/icon.webp"><link rel="stylesheet" href="style.css"></head><body><a class="skip" href="#main">Skip to content</a><header><nav aria-label="Main navigation"><a class="brand" href="index.html"><span>EMBER</span>WOLF</a><a href="index.html">Home</a><a href="about.html" aria-current="page">About</a><a href="development.html">Development</a><a href="support.html">Support Us</a><a data-discord hidden>Discord</a></nav></header><main id="main"><div class="hero"><p class="eyebrow">The world of Vaelrath</p><h1>Adventure without a predetermined path.</h1><p>Emberwolf is an independently developed text-based MMORPG combining a persistent dark fantasy setting with cinematic presentation.</p></div><section><h2>Our development vision</h2><div class="grid"><article class="panel"><h3>Skills define your character</h3><p>Independent skill progression, crafting, gathering and combat without a traditional character class.</p></article><article class="panel"><h3>Explore Vaelrath</h3><p>Discover settlements, wilderness and regions beginning in Ashwick.</p></article><article class="panel"><h3>Time and weather</h3><p>A dynamic environment with day and night, changing conditions and NPC routines.</p></article><article class="panel"><h3>Shared adventures</h3><p>Multiplayer encounters, community and cooperative exploration.</p></article></div><p class="muted">These are planned features, not a claim that all systems are currently playable.</p></section></main><footer>Emberwolf · Independent game development<br><em>A world unwritten. A legacy unforged.</em></footer><script src="config.js"></script><script src="site.js"></script></body></html>
+<!doctype html><html lang="en"><head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; media-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; worker-src 'none'">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="assets/icon.webp"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="layout.css"><link rel="stylesheet" href="navigation.css"><link rel="stylesheet" href="about.css"><link rel="stylesheet" href="accessibility.css">
+
+
+
+
+
+    <title>About Emberwolf - Our Vision &amp; Philosophy</title>
+    <meta name="description" content="Discover the vision, identity and design philosophy behind Emberwolf, an independent cinematic text-based MMORPG built with Unreal Engine 5.">
+    <link rel="canonical" href="https://emberwolfgame.github.io/about.html">
+
+    <meta property="og:title" content="About Emberwolf - Our Vision &amp; Philosophy">
+    <meta property="og:description" content="Discover the vision, identity and design philosophy behind Emberwolf, an independent cinematic text-based MMORPG built with Unreal Engine 5.">
+    <meta property="og:url" content="https://emberwolfgame.github.io/about.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Emberwolf">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:image" content="https://emberwolfgame.github.io/assets/social/emberwolf-social.jpg">
+    <meta property="og:image:secure_url" content="https://emberwolfgame.github.io/assets/social/emberwolf-social.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Official Emberwolf branding. A world unwritten. A legacy unforged.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="About Emberwolf - Our Vision &amp; Philosophy">
+    <meta name="twitter:description" content="Discover the vision, identity and design philosophy behind Emberwolf, an independent cinematic text-based MMORPG built with Unreal Engine 5.">
+    <meta name="twitter:image" content="https://emberwolfgame.github.io/assets/social/emberwolf-social.jpg">
+    <meta name="twitter:image:alt" content="Official Emberwolf branding. A world unwritten. A legacy unforged.">
+    <meta name="theme-color" content="#F4A261">
+<!-- BEGIN EW SEARCH DISCOVERY -->
+<script type="application/ld+json" id="ew-structured-data">
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "Organization",
+            "@id": "https://emberwolfgame.github.io/#development",
+            "name": "Emberwolf Development",
+            "url": "https://emberwolfgame.github.io/",
+            "sameAs": [
+                "https://ko-fi.com/emberwolfgame",
+                "https://discord.gg/ppr9PDQmcU"
+            ]
+        },
+        {
+            "@type": "WebSite",
+            "@id": "https://emberwolfgame.github.io/#website",
+            "url": "https://emberwolfgame.github.io/",
+            "name": "Emberwolf",
+            "inLanguage": "en-US",
+            "publisher": {
+                "@id": "https://emberwolfgame.github.io/#development"
+            }
+        },
+        {
+            "@type": "WebPage",
+            "@id": "https://emberwolfgame.github.io/about.html#webpage",
+            "url": "https://emberwolfgame.github.io/about.html",
+            "name": "About Emberwolf - Our Vision \u0026 Philosophy",
+            "description": "Discover the vision, identity and design philosophy behind Emberwolf, an independent cinematic text-based MMORPG built with Unreal Engine 5.",
+            "inLanguage": "en-US",
+            "isPartOf": {
+                "@id": "https://emberwolfgame.github.io/#website"
+            }
+        }
+    ]
+}
+</script>
+<!-- END EW SEARCH DISCOVERY -->
+</head><body><a class="skip" href="#main">Skip to content</a><header class="ew-header">
+    <div class="ew-brand-area">
+        <a class="ew-wordmark" href="index.html"
+           aria-label="Emberwolf home">
+            <span>EMBER</span>WOLF
+        </a>
+        <p class="ew-tagline">
+            A world unwritten. A legacy unforged.
+        </p>
+    </div>
+
+    <nav class="ew-navigation ew-navigation-v2"
+     aria-label="Main navigation">
+
+    <button class="ew-menu-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="ew-menu">
+        <span class="ew-menu-icon" aria-hidden="true">&#9776;</span>
+        Menu
+    </button>
+
+    <div class="ew-menu" id="ew-menu">
+
+        <a href="index.html">Home</a>
+
+        <details class="ew-dropdown">
+            <summary>The Game</summary>
+            <div class="ew-dropdown-panel">
+                <a href="about.html" aria-current="page">About Emberwolf</a>
+                <a href="features.html">Gameplay Features</a>
+                <a href="world.html">World &amp; Lore</a>
+            </div>
+        </details>
+
+        <details class="ew-dropdown">
+            <summary>Development</summary>
+            <div class="ew-dropdown-panel">
+                <a href="development.html">Development Overview</a>
+                <a href="news.html">Development News</a>
+                <a href="roadmap.html">Roadmap</a>
+                <a href="patch-notes.html">Patch Notes</a>
+            </div>
+        </details>
+
+        <details class="ew-dropdown">
+            <summary>Community</summary>
+            <div class="ew-dropdown-panel">
+                <a href="https://discord.gg/ppr9PDQmcU">Official Discord</a>
+                <a href="faq.html">Frequently Asked Questions</a>
+            </div>
+        </details>
+
+        <a href="media.html">Media</a>
+
+        <details class="ew-dropdown">
+            <summary>Support Us</summary>
+            <div class="ew-dropdown-panel">
+                <a href="support.html">Support Emberwolf</a>
+                <a href="founders.html">Founder Recognition</a>
+
+            </div>
+        </details>
+
+        <a class="ew-play-link" href="play.html">Play</a>
+
+    </div>
+
+</nav>
+</header><main id="main" class="ew-about" tabindex="-1">
+
+    <!-- HERO -->
+
+    <section class="about-hero">
+
+        <p class="about-eyebrow">
+            THE GAME &middot; OUR VISION
+        </p>
+
+        <h1>
+            Beyond the Screen.<br>
+            <span>Within the World.</span>
+        </h1>
+
+        <p class="about-intro">
+            An MMORPG where imagination meets immersion,
+            and every adventure becomes part of
+            something greater.
+        </p>
+
+    </section>
+
+    <!-- GAME IDENTITY -->
+
+    <section class="about-section">
+
+        <div class="about-reading">
+
+            <p class="about-eyebrow">OUR IDENTITY</p>
+
+            <h2>What Is Emberwolf?</h2>
+
+            <p>
+                Emberwolf is an independently developed,
+                cinematic, text-based MMORPG built in
+                Unreal Engine 5 and set within the
+                dark fantasy world of Vaelrath.
+            </p>
+
+            <p>
+                Combining traditional role-playing depth
+                with modern audiovisual presentation,
+                Emberwolf places imagination, exploration,
+                and player identity at the center of
+                the experience.
+            </p>
+
+            <p>
+                Rather than relying on a conventional
+                three-dimensional gameplay presentation,
+                Emberwolf is designed around cinematic
+                narrative, interactive commands,
+                contextual actions, atmospheric audio,
+                and meaningful player decisions.
+            </p>
+
+            <p>
+                Our goal is to create a persistent
+                multiplayer world where players can
+                develop their own identities, master
+                their chosen skills, and leave behind
+                a legacy shaped by their adventures.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- DESIGN PHILOSOPHY -->
+
+    <section class="about-section">
+
+        <div class="about-section-heading">
+
+            <p class="about-eyebrow">OUR APPROACH</p>
+
+            <h2>The Design Philosophy</h2>
+
+            <p>
+                Five principles guide the experience
+                we are working to create.
+            </p>
+
+        </div>
+
+        <div class="about-principles">
+
+            <article class="about-principle">
+
+                <span class="about-number">01</span>
+
+                <div>
+                    <h3>Freedom Over Restriction</h3>
+
+                    <p>
+                        Your character should be defined
+                        by your choices and mastered skills,
+                        not a predetermined class.
+                        Every adventurer should have the
+                        freedom to discover their own path.
+                    </p>
+                </div>
+
+            </article>
+
+            <article class="about-principle">
+
+                <span class="about-number">02</span>
+
+                <div>
+                    <h3>Immersion Over Spectacle</h3>
+
+                    <p>
+                        Meaningful narrative, atmospheric
+                        sound, environmental presentation,
+                        and thoughtful interactions should
+                        bring the world to life.
+                    </p>
+                </div>
+
+            </article>
+
+            <article class="about-principle">
+
+                <span class="about-number">03</span>
+
+                <div>
+                    <h3>Depth Over Convenience</h3>
+
+                    <p>
+                        Progression should feel earned.
+                        Discovery should feel rewarding.
+                        Mastery should represent dedication,
+                        experience, and meaningful growth.
+                    </p>
+                </div>
+
+            </article>
+
+            <article class="about-principle">
+
+                <span class="about-number">04</span>
+
+                <div>
+                    <h3>A Living, Persistent World</h3>
+
+                    <p>
+                        Vaelrath is envisioned as a shared
+                        world where time passes, weather
+                        changes, inhabitants follow routines,
+                        and adventures unfold alongside
+                        the experiences of other players.
+                    </p>
+                </div>
+
+            </article>
+
+            <article class="about-principle">
+
+                <span class="about-number">05</span>
+
+                <div>
+                    <h3>Fairness Over Monetization</h3>
+
+                    <p>
+                        Financial support should never
+                        determine a player's competitive
+                        advantage. Emberwolf is committed
+                        to a no-pay-to-win philosophy.
+                    </p>
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- MEANING BEHIND THE NAME -->
+
+    <section class="about-section about-name">
+
+        <div class="about-section-heading">
+
+            <p class="about-eyebrow">OUR NAME</p>
+
+            <h2>Why Emberwolf?</h2>
+
+            <p>
+                Two symbols. One identity.
+            </p>
+
+        </div>
+
+        <div class="about-name-grid">
+
+            <article class="about-name-card">
+
+                <span class="about-symbol ember-symbol"
+                      aria-hidden="true">&#9670;</span>
+
+                <h3 class="about-ember">Ember</h3>
+
+                <p class="about-name-keywords">
+                    Potential. Creation. Beginning.
+                </p>
+
+                <p>
+                    An ember represents the beginning
+                    of something greater. A small spark
+                    capable of becoming a lasting flame.
+                    It symbolizes creation, perseverance,
+                    and the potential within every
+                    new adventure.
+                </p>
+
+            </article>
+
+            <article class="about-name-card">
+
+                <span class="about-symbol wolf-symbol"
+                      aria-hidden="true">&#9670;</span>
+
+                <h3>Wolf</h3>
+
+                <p class="about-name-keywords">
+                    Resilience. Independence. Fellowship.
+                </p>
+
+                <p>
+                    The wolf represents strength,
+                    determination, adaptability, and
+                    the balance between individual
+                    independence and the power
+                    of belonging to something greater.
+                </p>
+
+            </article>
+
+        </div>
+
+        <div class="about-name-conclusion">
+
+            <p>
+                Together, Emberwolf represents the
+                journey from humble beginnings to a
+                legacy forged through determination,
+                discovery, and adventure.
+            </p>
+
+            <blockquote>
+                Every great legacy begins
+                with a single ember.
+            </blockquote>
+
+        </div>
+
+    </section>
+
+    <!-- INDEPENDENT DEVELOPMENT -->
+
+    <section class="about-section">
+
+        <div class="about-reading">
+
+            <p class="about-eyebrow">
+                INDEPENDENT DEVELOPMENT
+            </p>
+
+            <h2>Building Something Different</h2>
+
+            <p>
+                Emberwolf is an independent game
+                development project built around
+                thoughtful design, sustainable
+                development, and community involvement.
+            </p>
+
+            <p>
+                Our priority is creating a meaningful
+                experience rather than rushing toward
+                an artificial release deadline.
+                Systems are planned, implemented,
+                tested, and refined as development
+                progresses.
+            </p>
+
+            <p>
+                We believe that transparency and
+                constructive community feedback
+                are important parts of building
+                a lasting multiplayer world.
+            </p>
+
+            <div class="about-tags">
+
+                <span>Unreal Engine 5</span>
+                <span>Independent</span>
+                <span>Dark Fantasy</span>
+                <span>MMORPG</span>
+                <span>Text-Based</span>
+                <span>Cinematic</span>
+
+            </div>
+
+            <aside class="about-development-note">
+
+                <h3>Currently in Development</h3>
+
+                <p>
+                    Emberwolf is not yet publicly released.
+                    Gameplay systems and features described
+                    throughout this website represent our
+                    development vision unless specifically
+                    identified as implemented and validated.
+                </p>
+
+            </aside>
+
+        </div>
+
+    </section>
+
+    <!-- COMMUNITY -->
+
+    <section class="about-section about-community">
+
+        <p class="about-eyebrow">THE JOURNEY AHEAD</p>
+
+        <h2>Be Part of the Journey</h2>
+
+        <p>
+            Follow our progress, explore the vision,
+            connect with fellow adventurers, and
+            help shape the future of Emberwolf.
+        </p>
+
+        <div class="about-actions">
+
+            <a class="about-button primary"
+               href="features.html">
+                Explore Gameplay
+            </a>
+
+            <a class="about-button secondary"
+               href="roadmap.html">
+                Development Roadmap
+            </a>
+
+        </div>
+
+        <div class="about-secondary-links">
+
+            <a href="https://discord.gg/ppr9PDQmcU">
+                Join the Community
+            </a>
+
+            <span aria-hidden="true">&middot;</span>
+
+            <a href="support.html">
+                Support Development
+            </a>
+
+        </div>
+
+    </section>
+
+</main><footer class="ew-footer">
+
+    <div class="ew-footer-grid">
+
+        <div class="ew-footer-brand">
+            <a class="ew-footer-logo" href="index.html">
+                <span>EMBER</span>WOLF
+            </a>
+            <p class="ew-footer-tagline">
+                A world unwritten. A legacy unforged.
+            </p>
+        </div>
+
+        <div class="ew-footer-links">
+            <h2>Explore</h2>
+            <a href="index.html">Home</a>
+            <a href="about.html">The Game</a>
+            <a href="development.html">Development</a>
+        </div>
+
+        <div class="ew-footer-links">
+            <h2>Community</h2>
+            <a href="https://discord.gg/ppr9PDQmcU">
+                Official Discord
+            </a>
+            <a href="support.html">Founder Program</a>
+            <a href="https://ko-fi.com/emberwolfgame">
+                Support on Ko-fi
+            </a>
+        </div>
+
+    </div>
+
+    <div class="ew-footer-privacy">
+    <h2>Privacy &amp; External Services</h2>
+    <p>This website does not use its own advertising trackers or analytics cookies. GitHub Pages hosts this website. Discord and Ko-fi provide community and voluntary membership services and may process information under their own policies. Supporter information may be shared with Emberwolf through those services; public founder recognition is opt-in.</p>
+    <p><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy</a> &middot; <a href="https://discord.com/privacy">Discord Privacy</a> &middot; <a href="https://more.ko-fi.com/privacy">Ko-fi Privacy</a></p>
+</div>
+
+    <div class="ew-footer-bottom">
+        <p>&copy; 2026 Emberwolf. All rights reserved.</p>
+        <p>Independent game development.</p>
+    </div>
+
+</footer><script src="config.js"></script><script src="site.js"></script><script src="navigation.js"></script></body></html>

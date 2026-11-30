@@ -1,1 +1,596 @@
-﻿<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Support Us | Emberwolf</title><meta name="description" content="Support Emberwolf through Ko-fi and explore the Founder Program."><link rel="icon" href="assets/icon.webp"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="support.css"></head><body class="support-page"><a class="skip" href="#main">Skip to content</a><header><nav aria-label="Main navigation"><a class="brand" href="index.html"><span>EMBER</span>WOLF</a><a href="index.html">Home</a><a href="about.html">About</a><a href="development.html">Development</a><a href="support.html" aria-current="page">Support Us</a><a data-discord hidden>Discord</a></nav></header><main id="main"><div class="hero"><p class="eyebrow">Community-supported development</p><h1>Forge the Future</h1><p>Voluntary contributions help fund independent game development, hosting, tools and testing. Every contribution helps bring Vaelrath to life.</p><a class="button" href="https://ko-fi.com/emberwolfgame">Make a Contribution</a><p class="muted">Payments are handled by Ko-fi and its payment providers.</p></div><section><h2>The Founder Program</h2><p id="membership-status" class="muted">Memberships are being prepared and are not yet announced as available.</p><div class="grid"><article class="panel tier"><div class="body"><h3>Ember Supporter</h3><p class="price">$3<small> / month</small></p><ul><li>Exclusive Ember Supporter Discord role</li><li>Supporter-only development posts</li></ul><a class="button secondary membership-link" href="https://ko-fi.com/emberwolfgame" hidden>View memberships on Ko-fi</a></div></article><article class="panel tier"><div class="body"><h3>Hearthkeeper</h3><p class="price">$5<small> / month</small></p><ul><li>Exclusive Hearthkeeper Discord role</li><li>Supporter-only development posts</li><li>Behind-the-scenes development content</li><li>Exclusive supporter discussion channels</li></ul><a class="button secondary membership-link" href="https://ko-fi.com/emberwolfgame" hidden>View memberships on Ko-fi</a></div></article><article class="panel tier"><div class="body"><h3>Founding Adventurer</h3><p class="price">$10<small> / month</small></p><ul><li>Exclusive Founding Adventurer Discord role</li><li>All content and discussion benefits of preceding tiers</li><li>Optional founder recognition on the official website</li></ul><a class="button secondary membership-link" href="https://ko-fi.com/emberwolfgame" hidden>View memberships on Ko-fi</a></div></article><article class="panel tier"><div class="body"><h3>Legacy Founder</h3><p class="price">$25<small> / month</small></p><ul><li>Exclusive Legacy Founder Discord role</li><li>All content and discussion benefits of preceding tiers</li><li>Optional distinguished website recognition</li><li>Optional official supporter credits</li></ul><a class="button secondary membership-link" href="https://ko-fi.com/emberwolfgame" hidden>View memberships on Ko-fi</a></div></article></div><p class="muted">Memberships do not grant competitive gameplay advantages, ownership, or guaranteed testing access. Discord benefits require a connected account.</p></section><section><h2>Funding Milestones</h2><div class="milestone"><strong>$15/mo</strong><span>Initial dedicated server hosting</span></div><div class="milestone"><strong>$30/mo</strong><span>Hosting, backups and infrastructure reserves</span></div><div class="milestone"><strong>$50/mo</strong><span>Expanded testing infrastructure</span></div><div class="milestone"><strong>$100/mo</strong><span>Development tools and production resources</span></div><div class="milestone"><strong>$250/mo</strong><span>Additional infrastructure and content development</span></div><div class="milestone"><strong>$500/mo</strong><span>Expanded production resources, artwork and audio</span></div><p class="muted">Funding targets, not actual expenses or release commitments.</p></section><section><h2>Founder Recognition</h2><p>With permission, we recognize the supporters helping make Emberwolf possible.</p><div class="grid"><article class="panel"><h3>Legacy Founders</h3><ul id="legacy-founders"><li>Awaiting our first recognized founder.</li></ul></article><article class="panel"><h3>Founding Adventurers</h3><ul id="founding-adventurers"><li>Awaiting our first recognized founder.</li></ul></article></div></section></main><footer>Emberwolf Â· Independent game development<br><em>A world unwritten. A legacy unforged.</em></footer><script src="config.js"></script><script src="site.js"></script></body></html>
+<!doctype html><html lang="en"><head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; media-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; worker-src 'none'">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="assets/icon.webp"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="support.css"><link rel="stylesheet" href="layout.css"><link rel="stylesheet" href="navigation.css"><link rel="stylesheet" href="accessibility.css">
+
+
+
+
+
+    <title>Support Independent Development - Emberwolf</title>
+    <meta name="description" content="Support Emberwolf&#x27;s independent development through the Founder Program, voluntary memberships, community participation and development funding goals.">
+    <link rel="canonical" href="https://emberwolfgame.github.io/support.html">
+
+    <meta property="og:title" content="Support Independent Development - Emberwolf">
+    <meta property="og:description" content="Support Emberwolf&#x27;s independent development through the Founder Program, voluntary memberships, community participation and development funding goals.">
+    <meta property="og:url" content="https://emberwolfgame.github.io/support.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Emberwolf">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:image" content="https://emberwolfgame.github.io/assets/social/emberwolf-social.jpg">
+    <meta property="og:image:secure_url" content="https://emberwolfgame.github.io/assets/social/emberwolf-social.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Official Emberwolf branding. A world unwritten. A legacy unforged.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Support Independent Development - Emberwolf">
+    <meta name="twitter:description" content="Support Emberwolf&#x27;s independent development through the Founder Program, voluntary memberships, community participation and development funding goals.">
+    <meta name="twitter:image" content="https://emberwolfgame.github.io/assets/social/emberwolf-social.jpg">
+    <meta name="twitter:image:alt" content="Official Emberwolf branding. A world unwritten. A legacy unforged.">
+    <meta name="theme-color" content="#F4A261">
+<!-- BEGIN EW SEARCH DISCOVERY -->
+<script type="application/ld+json" id="ew-structured-data">
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "Organization",
+            "@id": "https://emberwolfgame.github.io/#development",
+            "name": "Emberwolf Development",
+            "url": "https://emberwolfgame.github.io/",
+            "sameAs": [
+                "https://ko-fi.com/emberwolfgame",
+                "https://discord.gg/ppr9PDQmcU"
+            ]
+        },
+        {
+            "@type": "WebSite",
+            "@id": "https://emberwolfgame.github.io/#website",
+            "url": "https://emberwolfgame.github.io/",
+            "name": "Emberwolf",
+            "inLanguage": "en-US",
+            "publisher": {
+                "@id": "https://emberwolfgame.github.io/#development"
+            }
+        },
+        {
+            "@type": "WebPage",
+            "@id": "https://emberwolfgame.github.io/support.html#webpage",
+            "url": "https://emberwolfgame.github.io/support.html",
+            "name": "Support Independent Development - Emberwolf",
+            "description": "Support Emberwolf's independent development through the Founder Program, voluntary memberships, community participation and development funding goals.",
+            "inLanguage": "en-US",
+            "isPartOf": {
+                "@id": "https://emberwolfgame.github.io/#website"
+            }
+        }
+    ]
+}
+</script>
+<!-- END EW SEARCH DISCOVERY -->
+</head><body class="support-page"><a class="skip" href="#main">Skip to content</a><header class="ew-header">
+    <div class="ew-brand-area">
+        <a class="ew-wordmark" href="index.html"
+           aria-label="Emberwolf home">
+            <span>EMBER</span>WOLF
+        </a>
+        <p class="ew-tagline">
+            A world unwritten. A legacy unforged.
+        </p>
+    </div>
+
+    <nav class="ew-navigation ew-navigation-v2"
+     aria-label="Main navigation">
+
+    <button class="ew-menu-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="ew-menu">
+        <span class="ew-menu-icon" aria-hidden="true">&#9776;</span>
+        Menu
+    </button>
+
+    <div class="ew-menu" id="ew-menu">
+
+        <a href="index.html">Home</a>
+
+        <details class="ew-dropdown">
+            <summary>The Game</summary>
+            <div class="ew-dropdown-panel">
+                <a href="about.html">About Emberwolf</a>
+                <a href="features.html">Gameplay Features</a>
+                <a href="world.html">World &amp; Lore</a>
+            </div>
+        </details>
+
+        <details class="ew-dropdown">
+            <summary>Development</summary>
+            <div class="ew-dropdown-panel">
+                <a href="development.html">Development Overview</a>
+                <a href="news.html">Development News</a>
+                <a href="roadmap.html">Roadmap</a>
+                <a href="patch-notes.html">Patch Notes</a>
+            </div>
+        </details>
+
+        <details class="ew-dropdown">
+            <summary>Community</summary>
+            <div class="ew-dropdown-panel">
+                <a href="https://discord.gg/ppr9PDQmcU">Official Discord</a>
+                <a href="faq.html">Frequently Asked Questions</a>
+            </div>
+        </details>
+
+        <a href="media.html">Media</a>
+
+        <details class="ew-dropdown">
+            <summary>Support Us</summary>
+            <div class="ew-dropdown-panel">
+                <a href="support.html" aria-current="page">Support Emberwolf</a>
+                <a href="founders.html">Founder Recognition</a>
+
+            </div>
+        </details>
+
+        <a class="ew-play-link" href="play.html">Play</a>
+
+    </div>
+
+</nav>
+</header><main id="main" tabindex="-1"><div class="hero"><p class="eyebrow">Community-supported development</p><h1>Forge the Future</h1><p>Voluntary contributions help fund independent game development, hosting, tools and testing. Every contribution helps bring Vaelrath to life.</p><a class="button" href="https://ko-fi.com/emberwolfgame">Make a Contribution</a><p class="muted">Payments are handled by Ko-fi and its payment providers.</p></div><section><h2>The Founder Program</h2><p id="membership-status" class="muted">Memberships are being prepared and are not yet announced as available.</p><div class="grid"><article class="panel tier"><div class="body"><h3>Ember Supporter</h3><p class="price">$3<small> / month</small></p><ul><li>Exclusive Ember Supporter Discord role</li><li>Supporter-only development posts</li></ul><a class="button secondary membership-link" href="https://ko-fi.com/emberwolfgame" hidden>View memberships on Ko-fi</a></div></article><article class="panel tier"><div class="body"><h3>Hearthkeeper</h3><p class="price">$5<small> / month</small></p><ul><li>Exclusive Hearthkeeper Discord role</li><li>Supporter-only development posts</li><li>Behind-the-scenes development content</li><li>Exclusive supporter discussion channels</li></ul><a class="button secondary membership-link" href="https://ko-fi.com/emberwolfgame" hidden>View memberships on Ko-fi</a></div></article><article class="panel tier"><div class="body"><h3>Founding Adventurer</h3><p class="price">$10<small> / month</small></p><ul><li>Exclusive Founding Adventurer Discord role</li><li>All content and discussion benefits of preceding tiers</li><li>Optional founder recognition on the official website</li></ul><a class="button secondary membership-link" href="https://ko-fi.com/emberwolfgame" hidden>View memberships on Ko-fi</a></div></article><article class="panel tier"><div class="body"><h3>Legacy Founder</h3><p class="price">$25<small> / month</small></p><ul><li>Exclusive Legacy Founder Discord role</li><li>All content and discussion benefits of preceding tiers</li><li>Optional distinguished website recognition</li><li>Optional official supporter credits</li></ul><a class="button secondary membership-link" href="https://ko-fi.com/emberwolfgame" hidden>View memberships on Ko-fi</a></div></article></div><p class="muted">Memberships do not grant competitive gameplay advantages, ownership, or guaranteed testing access. Discord benefits require a connected account.</p></section>
+<!-- BEGIN EW SUPPORT SPENDING -->
+
+<section class="ew-support-refinement"
+         id="support-spending">
+
+    <p class="ew-support-eyebrow">
+        BUILDING A SUSTAINABLE WORLD
+    </p>
+
+    <h2>Where Your Support Goes</h2>
+
+    <p class="ew-support-intro">
+        Every contribution helps support the independent
+        development and long-term sustainability of Emberwolf.
+    </p>
+
+    <div class="ew-support-grid">
+
+        <article class="ew-support-card">
+            <span class="ew-support-number">01</span>
+            <h3>Server Infrastructure</h3>
+            <p>
+                Hosting, persistent world services,
+                reliable connections, and supporting
+                infrastructure.
+            </p>
+        </article>
+
+        <article class="ew-support-card">
+            <span class="ew-support-number">02</span>
+            <h3>Development Tools</h3>
+            <p>
+                Software, development resources,
+                build management, and essential
+                project tooling.
+            </p>
+        </article>
+
+        <article class="ew-support-card">
+            <span class="ew-support-number">03</span>
+            <h3>World &amp; Content</h3>
+            <p>
+                Expanding Vaelrath through locations,
+                characters, encounters, professions,
+                and narrative experiences.
+            </p>
+        </article>
+
+        <article class="ew-support-card">
+            <span class="ew-support-number">04</span>
+            <h3>Artwork &amp; Audio</h3>
+            <p>
+                Supporting the cinematic presentation,
+                atmosphere, visual identity, and
+                immersive sound of Emberwolf.
+            </p>
+        </article>
+
+        <article class="ew-support-card">
+            <span class="ew-support-number">05</span>
+            <h3>Testing &amp; Reliability</h3>
+            <p>
+                Performance testing, quality assurance,
+                backups, and improvements to the
+                overall player experience.
+            </p>
+        </article>
+
+        <article class="ew-support-card">
+            <span class="ew-support-number">06</span>
+            <h3>Long-Term Sustainability</h3>
+            <p>
+                Helping Emberwolf grow responsibly
+                and remain independently developed.
+            </p>
+        </article>
+
+    </div>
+
+</section>
+
+<!-- END EW SUPPORT SPENDING -->
+
+<section><h2>Funding Milestones</h2><div class="milestone"><strong>$15/mo</strong><span>Initial dedicated server hosting</span></div><div class="milestone"><strong>$30/mo</strong><span>Hosting, backups and infrastructure reserves</span></div><div class="milestone"><strong>$50/mo</strong><span>Expanded testing infrastructure</span></div><div class="milestone"><strong>$100/mo</strong><span>Development tools and production resources</span></div><div class="milestone"><strong>$250/mo</strong><span>Additional infrastructure and content development</span></div><div class="milestone"><strong>$500/mo</strong><span>Expanded production resources, artwork and audio</span></div><p class="muted">Funding targets, not actual expenses or release commitments.</p>
+<!-- BEGIN EW SUPPORT FUNDING NOTE -->
+
+<div class="ew-support-note">
+
+    <strong>Understanding Our Funding Goals</strong>
+
+    <p>
+        These milestones represent proposed monthly
+        funding targets and development priorities.
+        They are not current funding totals, guaranteed
+        project costs, or fixed delivery commitments.
+    </p>
+
+    <p>
+        Funding priorities may evolve as development
+        progresses. Actual funding progress will only
+        be reported when reliable figures are available.
+    </p>
+
+</div>
+
+<!-- END EW SUPPORT FUNDING NOTE -->
+
+</section>
+<!-- BEGIN EW SUPPORT FAIRNESS -->
+
+<section class="ew-support-refinement"
+         id="support-fairness">
+
+    <p class="ew-support-eyebrow">
+        OUR COMMITMENT TO THE COMMUNITY
+    </p>
+
+    <h2>Our Commitment to Fairness</h2>
+
+    <p class="ew-support-intro">
+        Financial support helps build Emberwolf.
+        It does not determine your power, progression,
+        or success within Vaelrath.
+    </p>
+
+    <div class="ew-support-policy-grid">
+
+        <div>
+            <strong>No Pay-to-Win</strong>
+            <p>
+                Financial contributions do not purchase
+                combat power, progression, or preferential
+                gameplay advantages.
+            </p>
+        </div>
+
+        <div>
+            <strong>Entirely Voluntary</strong>
+            <p>
+                Supporting development is optional.
+                Community participation is welcome
+                regardless of financial contribution.
+            </p>
+        </div>
+
+        <div>
+            <strong>No Guaranteed Access</strong>
+            <p>
+                Membership does not automatically
+                guarantee playtesting access or
+                a particular release date.
+            </p>
+        </div>
+
+        <div>
+            <strong>Independent Development</strong>
+            <p>
+                Contributions do not provide ownership,
+                equity, financial returns, or control
+                over project decisions.
+            </p>
+        </div>
+
+    </div>
+
+    <div class="ew-support-statement">
+
+        <p>
+            Your legacy is earned through adventure.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- END EW SUPPORT FAIRNESS -->
+
+
+<!-- BEGIN EW SUPPORT COMMUNITY -->
+
+<section class="ew-support-refinement"
+         id="support-community">
+
+    <p class="ew-support-eyebrow">
+        EVERY EMBER MATTERS
+    </p>
+
+    <h2>Support Without Spending</h2>
+
+    <p class="ew-support-intro">
+        Financial contributions are only one way to
+        help Emberwolf grow. Your participation,
+        enthusiasm, and feedback matter just as much.
+    </p>
+
+    <div class="ew-support-grid">
+
+        <article class="ew-support-card">
+            <h3>Join the Community</h3>
+            <p>
+                Become part of our growing community
+                and participate in the conversation.
+            </p>
+            <a href="https://discord.gg/ppr9PDQmcU">
+                Join Discord &rarr;
+            </a>
+        </article>
+
+        <article class="ew-support-card">
+            <h3>Share Emberwolf</h3>
+            <p>
+                Introduce Emberwolf to friends and
+                others who enjoy immersive fantasy worlds.
+            </p>
+            <a href="media.html">
+                Official Media &rarr;
+            </a>
+        </article>
+
+        <article class="ew-support-card">
+            <h3>Provide Feedback</h3>
+            <p>
+                Share constructive suggestions and
+                help improve the player experience.
+            </p>
+            <a href="https://discord.gg/ppr9PDQmcU">
+                Community Discussions &rarr;
+            </a>
+        </article>
+
+        <article class="ew-support-card">
+            <h3>Participate in Testing</h3>
+            <p>
+                Help identify issues when approved
+                playtesting opportunities become available.
+            </p>
+            <a href="play.html">
+                Playtesting Information &rarr;
+            </a>
+        </article>
+
+        <article class="ew-support-card">
+            <h3>Follow Development</h3>
+            <p>
+                Stay informed as Emberwolf evolves
+                through its development milestones.
+            </p>
+            <a href="news.html">
+                Development News &rarr;
+            </a>
+        </article>
+
+        <article class="ew-support-card">
+            <h3>Create Community Content</h3>
+            <p>
+                Help introduce the world of Emberwolf
+                through community coverage and content.
+            </p>
+            <a href="media.html#creator-resources">
+                Creator Resources &rarr;
+            </a>
+        </article>
+
+    </div>
+
+</section>
+
+<!-- END EW SUPPORT COMMUNITY -->
+
+
+<!-- BEGIN EW SUPPORT MEMBERSHIP GUIDANCE -->
+
+<section class="ew-support-refinement"
+         id="support-membership-guide">
+
+    <p class="ew-support-eyebrow">
+        BECOMING A SUPPORTER
+    </p>
+
+    <h2>How Membership Works</h2>
+
+    <div class="ew-support-steps">
+
+        <article>
+            <span>01</span>
+            <div>
+                <h3>Choose Your Membership</h3>
+                <p>
+                    Visit our official Ko-fi page and
+                    select the membership tier that
+                    best suits you.
+                </p>
+            </div>
+        </article>
+
+        <article>
+            <span>02</span>
+            <div>
+                <h3>Connect Your Discord Account</h3>
+                <p>
+                    Follow Ko-fi's Discord connection
+                    instructions to associate your
+                    membership with your community account.
+                </p>
+            </div>
+        </article>
+
+        <article>
+            <span>03</span>
+            <div>
+                <h3>Join the Emberwolf Community</h3>
+                <p>
+                    Join the official Discord server
+                    to access the community benefits
+                    associated with your membership.
+                </p>
+            </div>
+        </article>
+
+        <article>
+            <span>04</span>
+            <div>
+                <h3>Manage Your Membership</h3>
+                <p>
+                    Membership payments, changes, and
+                    cancellation are managed through Ko-fi.
+                </p>
+            </div>
+        </article>
+
+    </div>
+
+    <div class="ew-support-note">
+
+        <strong>External Payment Processing</strong>
+
+        <p>
+            This website does not collect payment card
+            information or Ko-fi account credentials.
+            Membership transactions are handled externally
+            through Ko-fi and its payment providers.
+        </p>
+
+        <p>
+            Contributions support development and are
+            not an investment, preorder, or purchase
+            of future gameplay functionality.
+        </p>
+
+    </div>
+
+    <div class="ew-support-actions">
+
+        <a class="ew-support-button primary"
+           href="https://ko-fi.com/emberwolfgame">
+            Visit Official Ko-fi
+        </a>
+
+        <a class="ew-support-button secondary"
+           href="https://discord.gg/ppr9PDQmcU">
+            Join Official Discord
+        </a>
+
+    </div>
+
+</section>
+
+<!-- END EW SUPPORT MEMBERSHIP GUIDANCE -->
+
+<section><h2>Founder Recognition</h2><p>With permission, we recognize the supporters helping make Emberwolf possible.</p><div class="grid"><article class="panel"><h3>Legacy Founders</h3><ul id="legacy-founders"><li>Awaiting our first recognized founder.</li></ul></article><article class="panel"><h3>Founding Adventurers</h3><ul id="founding-adventurers"><li>Awaiting our first recognized founder.</li></ul></article></div>
+<!-- BEGIN EW SUPPORT RECOGNITION -->
+
+<div class="ew-support-note">
+
+    <strong>Recognition Is Optional</strong>
+
+    <p>
+        Eligible Founding Adventurers and Legacy Founders
+        may choose to receive public recognition.
+        Participation requires explicit consent.
+    </p>
+
+    <p>
+        Approved historical recognition may remain after
+        an eligible membership ends. Active membership
+        benefits remain separate.
+    </p>
+
+    <p>
+        Private account identifiers, contact information,
+        and payment details are not included in public
+        recognition records.
+    </p>
+
+    <div class="ew-support-actions">
+
+        <a class="ew-support-button secondary"
+           href="founders.html">
+
+            View Founder Recognition
+
+        </a>
+
+    </div>
+
+</div>
+
+<!-- END EW SUPPORT RECOGNITION -->
+
+</section></main><footer class="ew-footer">
+
+    <div class="ew-footer-grid">
+
+        <div class="ew-footer-brand">
+            <a class="ew-footer-logo" href="index.html">
+                <span>EMBER</span>WOLF
+            </a>
+            <p class="ew-footer-tagline">
+                A world unwritten. A legacy unforged.
+            </p>
+        </div>
+
+        <div class="ew-footer-links">
+            <h2>Explore</h2>
+            <a href="index.html">Home</a>
+            <a href="about.html">The Game</a>
+            <a href="development.html">Development</a>
+        </div>
+
+        <div class="ew-footer-links">
+            <h2>Community</h2>
+            <a href="https://discord.gg/ppr9PDQmcU">
+                Official Discord
+            </a>
+            <a href="support.html">Founder Program</a>
+            <a href="https://ko-fi.com/emberwolfgame">
+                Support on Ko-fi
+            </a>
+        </div>
+
+    </div>
+
+    <div class="ew-footer-privacy">
+    <h2>Privacy &amp; External Services</h2>
+    <p>This website does not use its own advertising trackers or analytics cookies. GitHub Pages hosts this website. Discord and Ko-fi provide community and voluntary membership services and may process information under their own policies. Supporter information may be shared with Emberwolf through those services; public founder recognition is opt-in.</p>
+    <p><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy</a> &middot; <a href="https://discord.com/privacy">Discord Privacy</a> &middot; <a href="https://more.ko-fi.com/privacy">Ko-fi Privacy</a></p>
+</div>
+
+    <div class="ew-footer-bottom">
+        <p>&copy; 2026 Emberwolf. All rights reserved.</p>
+        <p>Independent game development.</p>
+    </div>
+
+</footer><script src="config.js"></script><script src="site.js"></script><script src="navigation.js"></script><script src="support-data.js"></script>
+<script src="support.js"></script>
+</body></html>

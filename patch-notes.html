@@ -1,0 +1,687 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; media-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; worker-src 'none'">
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+    <link rel="icon" href="assets/icon.webp">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="layout.css">
+<link rel="stylesheet" href="navigation.css"><link rel="stylesheet" href="patch-notes.css">
+<link rel="alternate" type="application/rss+xml" title="Emberwolf Official Patch Notes" href="patches-rss.xml">
+<link rel="stylesheet" href="accessibility.css">
+
+
+
+
+
+    <title>Official Patch Notes - Emberwolf</title>
+    <meta name="description" content="Find official Emberwolf patch notes, verified release information, gameplay changes, improvements and important build notices as they become available.">
+    <link rel="canonical" href="https://emberwolfgame.github.io/patch-notes.html">
+
+    <meta property="og:title" content="Official Patch Notes - Emberwolf">
+    <meta property="og:description" content="Find official Emberwolf patch notes, verified release information, gameplay changes, improvements and important build notices as they become available.">
+    <meta property="og:url" content="https://emberwolfgame.github.io/patch-notes.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Emberwolf">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:image" content="https://emberwolfgame.github.io/assets/social/emberwolf-social.jpg">
+    <meta property="og:image:secure_url" content="https://emberwolfgame.github.io/assets/social/emberwolf-social.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Official Emberwolf branding. A world unwritten. A legacy unforged.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Official Patch Notes - Emberwolf">
+    <meta name="twitter:description" content="Find official Emberwolf patch notes, verified release information, gameplay changes, improvements and important build notices as they become available.">
+    <meta name="twitter:image" content="https://emberwolfgame.github.io/assets/social/emberwolf-social.jpg">
+    <meta name="twitter:image:alt" content="Official Emberwolf branding. A world unwritten. A legacy unforged.">
+    <meta name="theme-color" content="#F4A261">
+<!-- BEGIN EW SEARCH DISCOVERY -->
+<script type="application/ld+json" id="ew-structured-data">
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "Organization",
+            "@id": "https://emberwolfgame.github.io/#development",
+            "name": "Emberwolf Development",
+            "url": "https://emberwolfgame.github.io/",
+            "sameAs": [
+                "https://ko-fi.com/emberwolfgame",
+                "https://discord.gg/ppr9PDQmcU"
+            ]
+        },
+        {
+            "@type": "WebSite",
+            "@id": "https://emberwolfgame.github.io/#website",
+            "url": "https://emberwolfgame.github.io/",
+            "name": "Emberwolf",
+            "inLanguage": "en-US",
+            "publisher": {
+                "@id": "https://emberwolfgame.github.io/#development"
+            }
+        },
+        {
+            "@type": "WebPage",
+            "@id": "https://emberwolfgame.github.io/patch-notes.html#webpage",
+            "url": "https://emberwolfgame.github.io/patch-notes.html",
+            "name": "Official Patch Notes - Emberwolf",
+            "description": "Find official Emberwolf patch notes, verified release information, gameplay changes, improvements and important build notices as they become available.",
+            "inLanguage": "en-US",
+            "isPartOf": {
+                "@id": "https://emberwolfgame.github.io/#website"
+            }
+        }
+    ]
+}
+</script>
+<!-- END EW SEARCH DISCOVERY -->
+</head>
+<body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="ew-header">
+    <div class="ew-brand-area">
+        <a class="ew-wordmark" href="index.html"
+           aria-label="Emberwolf home">
+            <span>EMBER</span>WOLF
+        </a>
+        <p class="ew-tagline">
+            A world unwritten. A legacy unforged.
+        </p>
+    </div>
+
+    <nav class="ew-navigation ew-navigation-v2"
+     aria-label="Main navigation">
+
+    <button class="ew-menu-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="ew-menu">
+        <span class="ew-menu-icon" aria-hidden="true">&#9776;</span>
+        Menu
+    </button>
+
+    <div class="ew-menu" id="ew-menu">
+
+        <a href="index.html">Home</a>
+
+        <details class="ew-dropdown">
+            <summary>The Game</summary>
+            <div class="ew-dropdown-panel">
+                <a href="about.html">About Emberwolf</a>
+                <a href="features.html">Gameplay Features</a>
+                <a href="world.html">World &amp; Lore</a>
+            </div>
+        </details>
+
+        <details class="ew-dropdown">
+            <summary>Development</summary>
+            <div class="ew-dropdown-panel">
+                <a href="development.html">Development Overview</a>
+                <a href="news.html">Development News</a>
+                <a href="roadmap.html">Roadmap</a>
+                <a href="patch-notes.html" aria-current="page">Patch Notes</a>
+            </div>
+        </details>
+
+        <details class="ew-dropdown">
+            <summary>Community</summary>
+            <div class="ew-dropdown-panel">
+                <a href="https://discord.gg/ppr9PDQmcU">Official Discord</a>
+                <a href="faq.html">Frequently Asked Questions</a>
+            </div>
+        </details>
+
+        <a href="media.html">Media</a>
+
+        <details class="ew-dropdown">
+            <summary>Support Us</summary>
+            <div class="ew-dropdown-panel">
+                <a href="support.html">Support Emberwolf</a>
+                <a href="founders.html">Founder Recognition</a>
+
+            </div>
+        </details>
+
+        <a class="ew-play-link" href="play.html">Play</a>
+
+    </div>
+
+</nav>
+</header>
+
+    <main id="main" class="ew-patches" tabindex="-1">
+
+    <!-- HERO -->
+
+    <section class="patches-hero">
+
+        <p class="patches-eyebrow">
+            DEVELOPMENT &middot; OFFICIAL RELEASE HISTORY
+        </p>
+
+        <h1>
+            Forged Through<br>
+            <span>Change.</span>
+        </h1>
+
+        <p class="patches-intro">
+            Every improvement, every refinement,
+            every step toward a living world.
+        </p>
+
+        <p class="patches-hero-note">
+            The official record of approved
+            Emberwolf game updates.
+        </p>
+
+    </section>
+
+    <!-- GAME AVAILABILITY -->
+
+    <section class="patches-section"
+             id="game-availability">
+
+        <div class="patches-availability">
+
+            <p class="patches-eyebrow">
+                GAME AVAILABILITY
+            </p>
+
+            <h2 id="patches-availability-title">
+                Pre-Release Development
+            </h2>
+
+            <div class="patches-status">
+
+                <span class="patches-status-dot"
+                      aria-hidden="true"></span>
+
+                <span id="patches-game-status">
+                    In Development
+                </span>
+
+            </div>
+
+            <dl class="patches-availability-details">
+
+                <div>
+
+                    <dt>Public version</dt>
+
+                    <dd id="patches-public-version">
+                        Not yet released
+                    </dd>
+
+                </div>
+
+                <div>
+
+                    <dt>Latest public patch notes</dt>
+
+                    <dd id="patches-latest-release">
+                        Not yet published
+                    </dd>
+
+                </div>
+
+                <div>
+
+                    <dt>Public downloads</dt>
+
+                    <dd id="patches-download-status">
+                        Unavailable
+                    </dd>
+
+                </div>
+
+                <div>
+
+                    <dt>Development focus</dt>
+
+                    <dd id="patches-development-focus">
+                        Production Foundations
+                    </dd>
+
+                </div>
+
+            </dl>
+
+            <div class="patches-availability-links">
+
+                <a href="play.html">
+                    Game Availability &rarr;
+                </a>
+
+                <a href="roadmap.html">
+                    Development Roadmap &rarr;
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- RELEASE HISTORY -->
+
+    <section class="patches-section"
+             id="release-history">
+
+        <div class="patches-section-heading">
+
+            <p class="patches-eyebrow">
+                THE EMBERWOLF CHANGELOG
+            </p>
+
+            <h2>Release History</h2>
+
+            <p>
+                Explore official game updates,
+                implemented changes, improvements,
+                and documented fixes.
+            </p>
+
+        </div>
+
+        <div class="patches-controls">
+
+            <div>
+
+                <label for="patches-search">
+                    Search release history
+                </label>
+
+                <input type="search"
+                       id="patches-search"
+                       placeholder="Search versions or changes..."
+                       autocomplete="off">
+
+            </div>
+
+            <div>
+
+                <label for="patches-stage">
+                    Development stage
+                </label>
+
+                <select id="patches-stage">
+                    <option value="all">All Stages</option>
+                </select>
+
+            </div>
+
+            <div>
+
+                <label for="patches-sort">
+                    Sort releases
+                </label>
+
+                <select id="patches-sort">
+
+                    <option value="newest">
+                        Newest first
+                    </option>
+
+                    <option value="oldest">
+                        Oldest first
+                    </option>
+
+                </select>
+
+            </div>
+
+        </div>
+
+        <div id="patches-filters"
+             class="patches-filters"
+             role="group"
+             aria-label="Filter by update classification">
+        </div>
+
+        <div class="patches-results-bar">
+
+            <p id="patches-results"
+               role="status"
+               aria-live="polite">
+            </p>
+
+            <button type="button"
+                    id="patches-reset"
+                    hidden>
+                Clear filters
+            </button>
+
+        </div>
+
+        <div id="patches-release-list"
+             class="patches-release-list">
+
+            <p>Loading release history...</p>
+
+        </div>
+
+        <noscript>
+
+            <p class="patches-empty">
+                JavaScript is required to browse
+                the searchable release history.
+                Visit our Development Roadmap
+                for current project information.
+            </p>
+
+        </noscript>
+
+    </section>
+
+    <!-- UPDATE CLASSIFICATIONS -->
+
+    <section class="patches-section"
+             id="update-types">
+
+        <div class="patches-section-heading">
+
+            <p class="patches-eyebrow">
+                UNDERSTANDING OUR UPDATES
+            </p>
+
+            <h2>Every Change Matters</h2>
+
+            <p>
+                Different types of updates serve
+                different purposes throughout
+                Emberwolf's development.
+            </p>
+
+        </div>
+
+        <div class="patches-type-grid">
+
+            <article class="patches-type-card">
+
+                <span>01</span>
+
+                <h3>Major Updates</h3>
+
+                <p>
+                    Significant gameplay changes,
+                    major development milestones,
+                    and substantial additions
+                    to the player experience.
+                </p>
+
+            </article>
+
+            <article class="patches-type-card">
+
+                <span>02</span>
+
+                <h3>Minor Updates</h3>
+
+                <p>
+                    New gameplay features,
+                    additional content,
+                    and enhancements to
+                    existing systems.
+                </p>
+
+            </article>
+
+            <article class="patches-type-card">
+
+                <span>03</span>
+
+                <h3>Patches</h3>
+
+                <p>
+                    Improvements, balancing,
+                    corrections, and refinements
+                    to existing functionality.
+                </p>
+
+            </article>
+
+            <article class="patches-type-card">
+
+                <span>04</span>
+
+                <h3>Hotfixes</h3>
+
+                <p>
+                    Focused corrections addressing
+                    urgent defects, stability issues,
+                    or other significant problems.
+                </p>
+
+            </article>
+
+            <article class="patches-type-card">
+
+                <span>05</span>
+
+                <h3>Playtest Builds</h3>
+
+                <p>
+                    Controlled game builds intended
+                    for evaluation, functionality
+                    testing, and player feedback.
+                </p>
+
+            </article>
+
+            <article class="patches-type-card">
+
+                <span>06</span>
+
+                <h3>Maintenance Updates</h3>
+
+                <p>
+                    Operational improvements,
+                    maintenance-related changes,
+                    and updates supporting
+                    game reliability.
+                </p>
+
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- DEVELOPMENT STAGES -->
+
+    <section class="patches-section"
+             id="development-stages">
+
+        <div class="patches-section-heading">
+
+            <p class="patches-eyebrow">
+                FROM PROTOTYPE TO PRODUCTION
+            </p>
+
+            <h2>Development Stages</h2>
+
+            <p>
+                A build's development stage is
+                independent of its update classification.
+            </p>
+
+        </div>
+
+        <div class="patches-stages">
+
+            <div>
+                <span>01</span>
+                <h3>Prototype</h3>
+                <p>Early concept and gameplay exploration.</p>
+            </div>
+
+            <div>
+                <span>02</span>
+                <h3>Development</h3>
+                <p>Active implementation and integration.</p>
+            </div>
+
+            <div>
+                <span>03</span>
+                <h3>Pre-Alpha</h3>
+                <p>Early integrated gameplay evaluation.</p>
+            </div>
+
+            <div>
+                <span>04</span>
+                <h3>Alpha</h3>
+                <p>Core functionality testing and refinement.</p>
+            </div>
+
+            <div>
+                <span>05</span>
+                <h3>Beta</h3>
+                <p>Broader testing, balancing, and stability work.</p>
+            </div>
+
+            <div>
+                <span>06</span>
+                <h3>Release Candidate</h3>
+                <p>Builds undergoing final release evaluation.</p>
+            </div>
+
+            <div>
+                <span>07</span>
+                <h3>Production</h3>
+                <p>Approved operational game releases.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PUBLICATION POLICY -->
+
+    <aside class="patches-notice">
+
+        <h2>Our Commitment to Transparency</h2>
+
+        <p>
+            Official patch notes document actual
+            implemented changes associated with
+            identified game builds.
+        </p>
+
+        <p>
+            Planned functionality and approved
+            design documentation are not presented
+            as completed gameplay.
+        </p>
+
+        <p>
+            Where applicable, release notes will
+            identify important player notices,
+            compatibility requirements, data resets,
+            maintenance requirements, and known issues.
+        </p>
+
+        <p>
+            Publication of patch notes does not
+            necessarily indicate public availability
+            of the associated game build.
+        </p>
+
+    </aside>
+
+    <!-- COMMUNITY -->
+
+    <section class="patches-section patches-next">
+
+        <p class="patches-eyebrow">
+            THE JOURNEY CONTINUES
+        </p>
+
+        <h2>Stay Informed</h2>
+
+        <p>
+            Follow our development progress,
+            official announcements, and
+            future game releases.
+        </p>
+
+        <div class="patches-actions">
+
+            <a class="patches-button primary"
+               href="news.html">
+                Development News
+            </a>
+
+            <a class="patches-button secondary"
+               href="https://discord.gg/ppr9PDQmcU">
+                Join Discord
+            </a>
+
+        </div>
+
+    </section>
+
+<div id="patches-rss-link">
+    <a href="patches-rss.xml">
+        Subscribe to Emberwolf Patch Notes via RSS
+    </a>
+</div>
+</main>
+
+    <footer class="ew-footer">
+
+    <div class="ew-footer-grid">
+
+        <div class="ew-footer-brand">
+            <a class="ew-footer-logo" href="index.html">
+                <span>EMBER</span>WOLF
+            </a>
+            <p class="ew-footer-tagline">
+                A world unwritten. A legacy unforged.
+            </p>
+        </div>
+
+        <div class="ew-footer-links">
+            <h2>Explore</h2>
+            <a href="index.html">Home</a>
+            <a href="about.html">The Game</a>
+            <a href="development.html">Development</a>
+        </div>
+
+        <div class="ew-footer-links">
+            <h2>Community</h2>
+            <a href="https://discord.gg/ppr9PDQmcU">
+                Official Discord
+            </a>
+            <a href="support.html">Founder Program</a>
+            <a href="https://ko-fi.com/emberwolfgame">
+                Support on Ko-fi
+            </a>
+        </div>
+
+    </div>
+
+    <div class="ew-footer-privacy">
+    <h2>Privacy &amp; External Services</h2>
+    <p>This website does not use its own advertising trackers or analytics cookies. GitHub Pages hosts this website. Discord and Ko-fi provide community and voluntary membership services and may process information under their own policies. Supporter information may be shared with Emberwolf through those services; public founder recognition is opt-in.</p>
+    <p><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy</a> &middot; <a href="https://discord.com/privacy">Discord Privacy</a> &middot; <a href="https://more.ko-fi.com/privacy">Ko-fi Privacy</a></p>
+</div>
+
+    <div class="ew-footer-bottom">
+        <p>&copy; 2026 Emberwolf. All rights reserved.</p>
+        <p>Independent game development.</p>
+    </div>
+
+</footer>
+
+    <script src="config.js"></script>
+    <script src="site.js"></script>
+<script src="navigation.js"></script><script src="patch-data.js"></script>
+<script src="patch-notes.js"></script>
+</body>
+</html>

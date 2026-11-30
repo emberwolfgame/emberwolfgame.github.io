@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Emberwolf Development News</title>
+    <link>https://emberwolfgame.github.io/news.html</link>
+    <description>Official development news, announcements, gameplay updates, and stories from Emberwolf.</description>
+    <language>en-us</language>
+    <atom:link href="https://emberwolfgame.github.io/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>What Makes Emberwolf Different?</title>
+      <link>https://emberwolfgame.github.io/articles/what-makes-emberwolf-different.html</link>
+      <guid isPermaLink="true">https://emberwolfgame.github.io/articles/what-makes-emberwolf-different.html</guid>
+      <description>Discover Emberwolf&apos;s cinematic text-based gameplay, classless progression, living world, and meaningful approach to player identity.</description>
+      <category>Gameplay</category>
+      <dc:creator>Emberwolf Development</dc:creator>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Progression Without Classes</title>
+      <link>https://emberwolfgame.github.io/articles/progression-without-classes.html</link>
+      <guid isPermaLink="true">https://emberwolfgame.github.io/articles/progression-without-classes.html</guid>
+      <description>Explore Emberwolf&apos;s 22 planned skills, independent skill progression, Combat Level, Total Skill Level, and initial progression development.</description>
+      <category>Gameplay</category>
+      <dc:creator>Emberwolf Development</dc:creator>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Introducing the World of Vaelrath</title>
+      <link>https://emberwolfgame.github.io/articles/introducing-vaelrath.html</link>
+      <guid isPermaLink="true">https://emberwolfgame.github.io/articles/introducing-vaelrath.html</guid>
+      <description>Discover Ashwick, the six planned regions of Vaelrath, and our vision for The Chronicles of Vaelrath.</description>
+      <category>World &amp; Lore</category>
+      <dc:creator>Emberwolf Development</dc:creator>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Introducing the Emberwolf Founder Program</title>
+      <link>https://emberwolfgame.github.io/articles/introducing-the-founder-program.html</link>
+      <guid isPermaLink="true">https://emberwolfgame.github.io/articles/introducing-the-founder-program.html</guid>
+      <description>Discover the four Founder Program membership tiers, their community benefits, and our commitment to fair gameplay.</description>
+      <category>Founder Program</category>
+      <dc:creator>Emberwolf Development</dc:creator>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Development Update #001 — Building the Foundations</title>
+      <link>https://emberwolfgame.github.io/articles/development-update-001.html</link>
+      <guid isPermaLink="true">https://emberwolfgame.github.io/articles/development-update-001.html</guid>
+      <description>An overview of our production redesign, launcher reliability, initial skill progression, and upcoming development priorities.</description>
+      <category>Development</category>
+      <dc:creator>Emberwolf Development</dc:creator>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>A New Chapter Begins</title>
+      <link>https://emberwolfgame.github.io/articles/a-new-chapter-begins.html</link>
+      <guid isPermaLink="true">https://emberwolfgame.github.io/articles/a-new-chapter-begins.html</guid>
+      <description>Introducing the official Emberwolf website, Discord community, and Founder Program as we begin a new chapter in independent game development.</description>
+      <category>Announcements</category>
+      <dc:creator>Emberwolf Development</dc:creator>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>

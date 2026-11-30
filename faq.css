@@ -1,0 +1,542 @@
+/* EMBERWOLF FAQ */
+
+.ew-faq {
+    --faq-orange: #F4A261;
+    --faq-ivory: #DEDAD6;
+    --faq-muted: #AAAAAA;
+    --faq-border: #292929;
+
+    display: block;
+    width: 100%;
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 32px;
+    background: #000000;
+    color: var(--faq-ivory);
+    box-sizing: border-box;
+}
+
+.ew-faq *,
+.ew-faq *::before,
+.ew-faq *::after {
+    box-sizing: border-box;
+}
+
+.ew-faq [hidden] {
+    display: none !important;
+}
+
+/* HERO */
+
+.ew-faq .faq-hero {
+    display: block;
+    padding: 86px 16px 64px;
+    margin: 0;
+    background: transparent;
+    border: 0;
+    text-align: center;
+}
+
+.ew-faq .faq-eyebrow {
+    color: var(--faq-orange);
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    line-height: 1.7;
+    margin: 0 0 22px;
+}
+
+.ew-faq .faq-hero h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(38px, 7vw, 72px);
+    font-weight: 400;
+    line-height: 1.15;
+    color: var(--faq-ivory);
+    margin: 0 0 25px;
+}
+
+.ew-faq .faq-hero h1 span {
+    color: var(--faq-orange);
+}
+
+.ew-faq .faq-intro {
+    max-width: 650px;
+    margin: 0 auto;
+    color: var(--faq-muted);
+    font-size: 17px;
+    line-height: 1.85;
+}
+
+.ew-faq .faq-ornament {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    max-width: 300px;
+    margin: 36px auto 0;
+}
+
+.ew-faq .faq-ornament span {
+    flex: 1;
+    height: 1px;
+    background: #555555;
+}
+
+.ew-faq .faq-ornament i {
+    width: 8px;
+    height: 8px;
+    background: var(--faq-orange);
+    transform: rotate(45deg);
+}
+
+/* SEARCH */
+
+.ew-faq .faq-controls {
+    border-top: 1px solid var(--faq-border);
+    padding: 32px 0 0;
+}
+
+.ew-faq .faq-search label {
+    display: block;
+    color: var(--faq-ivory);
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.ew-faq .faq-search-row {
+    display: flex;
+    align-items: stretch;
+    gap: 12px;
+}
+
+.ew-faq .faq-search input {
+    flex: 1;
+    width: 100%;
+    min-width: 0;
+    min-height: 52px;
+    padding: 14px 18px;
+    background: #0B0B0B;
+    color: var(--faq-ivory);
+    border: 1px solid #444444;
+    border-radius: 4px;
+    font: inherit;
+    font-size: 15px;
+    box-shadow: none;
+}
+
+.ew-faq .faq-search input::placeholder {
+    color: #999999;
+}
+
+.ew-faq button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.ew-faq .faq-search button,
+.ew-faq .faq-empty button {
+    min-height: 44px;
+    padding: 12px 18px;
+    background: transparent;
+    color: var(--faq-ivory);
+    border: 1px solid #444444;
+    border-radius: 4px;
+}
+
+/* FILTERS */
+
+.ew-faq .faq-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 24px 0;
+}
+
+.ew-faq .faq-filters button {
+    min-height: 40px;
+    padding: 10px 14px;
+    background: #080808;
+    border: 1px solid #333333;
+    border-radius: 3px;
+    color: var(--faq-ivory);
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.ew-faq .faq-filters button[aria-pressed="true"] {
+    color: #000000;
+    background: var(--faq-orange);
+    border-color: var(--faq-orange);
+}
+
+.ew-faq .faq-filters button:hover:not([aria-pressed="true"]) {
+    border-color: var(--faq-orange);
+    color: var(--faq-orange);
+}
+
+/* RESULTS AND TOOLBAR */
+
+.ew-faq .faq-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 16px 0;
+    border-bottom: 1px solid var(--faq-border);
+}
+
+.ew-faq #faq-results {
+    margin: 0;
+    color: var(--faq-muted);
+    font-size: 13px;
+}
+
+.ew-faq .faq-toolbar-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.ew-faq .faq-toolbar button {
+    min-height: 32px;
+    background: transparent;
+    border: 0;
+    padding: 5px 0;
+    color: var(--faq-orange);
+    font-size: 12px;
+}
+
+.ew-faq .faq-toolbar button:hover {
+    text-decoration: underline;
+}
+
+.ew-faq .faq-toolbar button:disabled {
+    color: #777777;
+    cursor: default;
+}
+
+/* QUESTION GROUPS */
+
+.ew-faq .faq-category {
+    display: block;
+    padding: 34px 0 8px;
+    margin: 0;
+    background: transparent;
+    border: 0;
+}
+
+.ew-faq .faq-category-heading {
+    margin-bottom: 18px;
+}
+
+.ew-faq .faq-category-heading h2 {
+    margin: 0;
+    color: var(--faq-orange);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(23px, 4vw, 30px);
+    font-weight: 400;
+    line-height: 1.4;
+}
+
+/* NATIVE EXPANDABLE QUESTIONS */
+
+.ew-faq .faq-item {
+    margin: 0 0 12px;
+    padding: 0;
+    background: #080808;
+    border: 1px solid var(--faq-border);
+    border-radius: 4px;
+    scroll-margin-top: 120px;
+}
+
+.ew-faq .faq-item[open] {
+    border-color: #785339;
+}
+
+.ew-faq .faq-item summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    min-height: 62px;
+    padding: 20px 24px;
+    list-style: none;
+    cursor: pointer;
+    color: var(--faq-ivory);
+}
+
+.ew-faq .faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.ew-faq .faq-question {
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.ew-faq .faq-toggle {
+    display: block;
+    position: relative;
+    flex: 0 0 16px;
+    width: 16px;
+    height: 16px;
+    color: var(--faq-orange);
+}
+
+.ew-faq .faq-toggle::before,
+.ew-faq .faq-toggle::after {
+    content: "";
+    position: absolute;
+    top: 7px;
+    left: 0;
+    width: 16px;
+    height: 2px;
+    background: currentColor;
+}
+
+.ew-faq .faq-toggle::after {
+    transform: rotate(90deg);
+}
+
+.ew-faq .faq-item[open] .faq-toggle::after {
+    display: none;
+}
+
+/* ANSWERS */
+
+.ew-faq .faq-answer {
+    padding: 20px 24px 24px;
+    border-top: 1px solid var(--faq-border);
+}
+
+.ew-faq .faq-answer > p {
+    color: var(--faq-muted);
+    font-size: 15px;
+    line-height: 1.9;
+    margin: 0 0 18px;
+    overflow-wrap: anywhere;
+}
+
+.ew-faq .faq-related {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 15px;
+    font-size: 12px;
+    margin: 0 0 16px;
+}
+
+.ew-faq .faq-related > span {
+    color: var(--faq-muted);
+}
+
+.ew-faq .faq-related a {
+    color: var(--faq-orange);
+    text-decoration: none;
+}
+
+.ew-faq .faq-permalink {
+    font-size: 11px;
+    color: var(--faq-muted);
+    text-decoration: underline;
+}
+
+/* EMPTY RESULTS */
+
+.ew-faq .faq-empty {
+    padding: 48px 20px;
+    text-align: center;
+    border: 1px solid var(--faq-border);
+    margin: 24px 0;
+}
+
+.ew-faq .faq-empty h2 {
+    color: var(--faq-ivory);
+    font-family: Georgia, serif;
+    font-size: 26px;
+    font-weight: 400;
+}
+
+.ew-faq .faq-empty p {
+    color: var(--faq-muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* COMMUNITY HELP */
+
+.ew-faq .faq-help {
+    background: transparent;
+    border: 0;
+    border-top: 1px solid var(--faq-border);
+    padding: 58px 12px;
+    margin: 40px 0 0;
+    text-align: center;
+}
+
+.ew-faq .faq-help h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(28px, 5vw, 44px);
+    font-weight: 400;
+    color: var(--faq-ivory);
+    margin: 0 0 20px;
+}
+
+.ew-faq .faq-help > p:not(.faq-eyebrow) {
+    max-width: 650px;
+    margin: 0 auto;
+    color: var(--faq-muted);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.ew-faq .faq-help-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+    margin: 28px 0;
+}
+
+.ew-faq .faq-button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 46px;
+    padding: 14px 24px;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    border: 1px solid #444444;
+    border-radius: 4px;
+}
+
+.ew-faq .faq-button.primary {
+    background: var(--faq-orange);
+    color: #000000;
+    border-color: var(--faq-orange);
+}
+
+.ew-faq .faq-button.secondary {
+    background: transparent;
+    color: var(--faq-ivory);
+}
+
+.ew-faq .faq-button.primary:hover {
+    background: var(--faq-ivory);
+    border-color: var(--faq-ivory);
+}
+
+.ew-faq .faq-button.secondary:hover {
+    color: var(--faq-orange);
+    border-color: var(--faq-orange);
+}
+
+.ew-faq .faq-help .faq-disclaimer {
+    font-size: 12px !important;
+    color: #999999;
+}
+
+/* ACCESSIBILITY */
+
+.ew-faq a:focus-visible,
+.ew-faq button:focus-visible,
+.ew-faq input:focus-visible,
+.ew-faq summary:focus-visible {
+    outline: 2px solid var(--faq-orange);
+    outline-offset: 4px;
+}
+
+.ew-faq .faq-related a:hover {
+    text-decoration: underline;
+}
+
+/* MOBILE */
+
+@media (max-width: 760px) {
+
+    .ew-faq {
+        padding: 0 22px;
+    }
+
+    .ew-faq .faq-hero {
+        padding: 64px 8px 46px;
+    }
+}
+
+@media (max-width: 580px) {
+
+    .ew-faq {
+        padding: 0 16px;
+    }
+
+    .ew-faq .faq-hero {
+        padding: 48px 0 36px;
+    }
+
+    .ew-faq .faq-hero h1 {
+        font-size: clamp(30px, 9vw, 44px);
+    }
+
+    .ew-faq .faq-intro {
+        font-size: 15px;
+    }
+
+    .ew-faq .faq-eyebrow {
+        letter-spacing: 2px;
+    }
+
+    .ew-faq .faq-search-row {
+        gap: 8px;
+    }
+
+    .ew-faq .faq-search input {
+        font-size: 16px;
+        padding: 12px;
+    }
+
+    .ew-faq .faq-filters {
+        gap: 8px;
+    }
+
+    .ew-faq .faq-filters button {
+        min-height: 44px;
+        padding: 9px 12px;
+    }
+
+    .ew-faq .faq-item summary {
+        padding: 17px 16px;
+        gap: 12px;
+    }
+
+    .ew-faq .faq-answer {
+        padding: 18px 16px;
+    }
+
+    .ew-faq .faq-question,
+    .ew-faq .faq-answer > p {
+        font-size: 14px;
+    }
+
+    .ew-faq .faq-help-actions {
+        flex-direction: column;
+    }
+
+    .ew-faq .faq-help {
+        padding: 42px 0;
+    }
+}
+/* BEGIN EW FAQ STABLE CONTROLS */
+/* Keep the final control geometry during script initialization.
+   With scripting disabled, the original hidden rule still applies. */
+@media (scripting: enabled) {
+    .ew-faq #faq-controls[hidden] {
+        display: block !important;
+        visibility: hidden;
+    }
+}
+/* END EW FAQ STABLE CONTROLS */

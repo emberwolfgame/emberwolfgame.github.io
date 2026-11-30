@@ -1,0 +1,972 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; media-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; worker-src 'none'">
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+    <link rel="icon" href="assets/icon.webp">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="layout.css">
+<link rel="stylesheet" href="navigation.css"><link rel="stylesheet" href="features.css"><link rel="stylesheet" href="accessibility.css">
+
+
+
+
+
+    <title>Gameplay Features - Emberwolf</title>
+    <meta name="description" content="Explore Emberwolf&#x27;s planned classless progression, combat, professions, crafting, multiplayer gameplay and account-wide Legacy system.">
+    <link rel="canonical" href="https://emberwolfgame.github.io/features.html">
+
+    <meta property="og:title" content="Gameplay Features - Emberwolf">
+    <meta property="og:description" content="Explore Emberwolf&#x27;s planned classless progression, combat, professions, crafting, multiplayer gameplay and account-wide Legacy system.">
+    <meta property="og:url" content="https://emberwolfgame.github.io/features.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Emberwolf">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:image" content="https://emberwolfgame.github.io/assets/social/emberwolf-social.jpg">
+    <meta property="og:image:secure_url" content="https://emberwolfgame.github.io/assets/social/emberwolf-social.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Official Emberwolf branding. A world unwritten. A legacy unforged.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Gameplay Features - Emberwolf">
+    <meta name="twitter:description" content="Explore Emberwolf&#x27;s planned classless progression, combat, professions, crafting, multiplayer gameplay and account-wide Legacy system.">
+    <meta name="twitter:image" content="https://emberwolfgame.github.io/assets/social/emberwolf-social.jpg">
+    <meta name="twitter:image:alt" content="Official Emberwolf branding. A world unwritten. A legacy unforged.">
+    <meta name="theme-color" content="#F4A261">
+<!-- BEGIN EW SEARCH DISCOVERY -->
+<script type="application/ld+json" id="ew-structured-data">
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "Organization",
+            "@id": "https://emberwolfgame.github.io/#development",
+            "name": "Emberwolf Development",
+            "url": "https://emberwolfgame.github.io/",
+            "sameAs": [
+                "https://ko-fi.com/emberwolfgame",
+                "https://discord.gg/ppr9PDQmcU"
+            ]
+        },
+        {
+            "@type": "WebSite",
+            "@id": "https://emberwolfgame.github.io/#website",
+            "url": "https://emberwolfgame.github.io/",
+            "name": "Emberwolf",
+            "inLanguage": "en-US",
+            "publisher": {
+                "@id": "https://emberwolfgame.github.io/#development"
+            }
+        },
+        {
+            "@type": "WebPage",
+            "@id": "https://emberwolfgame.github.io/features.html#webpage",
+            "url": "https://emberwolfgame.github.io/features.html",
+            "name": "Gameplay Features - Emberwolf",
+            "description": "Explore Emberwolf's planned classless progression, combat, professions, crafting, multiplayer gameplay and account-wide Legacy system.",
+            "inLanguage": "en-US",
+            "isPartOf": {
+                "@id": "https://emberwolfgame.github.io/#website"
+            }
+        }
+    ]
+}
+</script>
+<!-- END EW SEARCH DISCOVERY -->
+</head>
+<body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="ew-header">
+    <div class="ew-brand-area">
+        <a class="ew-wordmark" href="index.html"
+           aria-label="Emberwolf home">
+            <span>EMBER</span>WOLF
+        </a>
+        <p class="ew-tagline">
+            A world unwritten. A legacy unforged.
+        </p>
+    </div>
+
+    <nav class="ew-navigation ew-navigation-v2"
+     aria-label="Main navigation">
+
+    <button class="ew-menu-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="ew-menu">
+        <span class="ew-menu-icon" aria-hidden="true">&#9776;</span>
+        Menu
+    </button>
+
+    <div class="ew-menu" id="ew-menu">
+
+        <a href="index.html">Home</a>
+
+        <details class="ew-dropdown">
+            <summary>The Game</summary>
+            <div class="ew-dropdown-panel">
+                <a href="about.html">About Emberwolf</a>
+                <a href="features.html" aria-current="page">Gameplay Features</a>
+                <a href="world.html">World &amp; Lore</a>
+            </div>
+        </details>
+
+        <details class="ew-dropdown">
+            <summary>Development</summary>
+            <div class="ew-dropdown-panel">
+                <a href="development.html">Development Overview</a>
+                <a href="news.html">Development News</a>
+                <a href="roadmap.html">Roadmap</a>
+                <a href="patch-notes.html">Patch Notes</a>
+            </div>
+        </details>
+
+        <details class="ew-dropdown">
+            <summary>Community</summary>
+            <div class="ew-dropdown-panel">
+                <a href="https://discord.gg/ppr9PDQmcU">Official Discord</a>
+                <a href="faq.html">Frequently Asked Questions</a>
+            </div>
+        </details>
+
+        <a href="media.html">Media</a>
+
+        <details class="ew-dropdown">
+            <summary>Support Us</summary>
+            <div class="ew-dropdown-panel">
+                <a href="support.html">Support Emberwolf</a>
+                <a href="founders.html">Founder Recognition</a>
+
+            </div>
+        </details>
+
+        <a class="ew-play-link" href="play.html">Play</a>
+
+    </div>
+
+</nav>
+</header>
+
+    <main id="main" class="ew-features" tabindex="-1">
+
+    <!-- HERO -->
+
+    <section class="features-hero">
+
+        <p class="features-eyebrow">
+            THE GAME &middot; GAMEPLAY FEATURES
+        </p>
+
+        <h1>
+            Forge Your<br>
+            <span>Own Path.</span>
+        </h1>
+
+        <p class="features-intro">
+            No predetermined classes. No prescribed
+            adventure. A world of possibilities
+            shaped by your decisions.
+        </p>
+
+        <p class="features-note">
+            Discover the gameplay experience
+            we are working to create.
+        </p>
+
+    </section>
+
+    <!-- FEATURE NAVIGATION -->
+
+    <div class="features-index"
+         aria-label="Gameplay sections">
+
+        <a href="#experience">The Experience</a>
+        <a href="#progression">Progression</a>
+        <a href="#combat">Combat</a>
+        <a href="#professions">Professions</a>
+        <a href="#exploration">Exploration</a>
+        <a href="#environment">Living World</a>
+        <a href="#multiplayer">Multiplayer</a>
+        <a href="#legacy">Legacy</a>
+
+    </div>
+
+    <!-- CINEMATIC GAMEPLAY -->
+
+    <section class="features-section" id="experience">
+
+        <div class="features-reading">
+
+            <p class="features-eyebrow">
+                01 &middot; THE EXPERIENCE
+            </p>
+
+            <h2>Cinematic Text-Based Gameplay</h2>
+
+            <p>
+                Emberwolf brings together the imagination
+                of traditional text-based role-playing
+                games and the atmospheric presentation
+                of modern game technology.
+            </p>
+
+            <p>
+                Experience Vaelrath through cinematic
+                narrative, contextual actions, interactive
+                commands, environmental presentation,
+                and immersive audio.
+            </p>
+
+            <p>
+                Rather than controlling a character
+                through a conventional three-dimensional
+                environment, you interact directly with
+                the world through its events, inhabitants,
+                locations, and opportunities.
+            </p>
+
+        </div>
+
+        <figure class="features-example">
+
+            <div class="example-top">
+
+                <span>ASHWICK</span>
+
+                <span class="example-weather">
+                    Evening &middot; Rain
+                </span>
+
+            </div>
+
+            <div class="example-feed">
+
+                <p class="example-narrative">
+                    The rain falls steadily over Ashwick.
+                    Beyond the settlement gates, a weathered
+                    trail disappears into the darkening
+                    woodland.
+                </p>
+
+                <p>
+                    A traveling merchant shelters beneath
+                    a nearby awning.
+                </p>
+
+                <p class="example-event">
+                    A distant roll of thunder echoes
+                    across the surrounding hills.
+                </p>
+
+            </div>
+
+            <div class="example-actions">
+
+                <span>Explore</span>
+                <span>Speak</span>
+                <span>Inspect</span>
+                <span>Travel</span>
+
+            </div>
+
+            <div class="example-command">
+                &gt; Enter a command...
+            </div>
+
+            <figcaption>
+                Illustrative gameplay example.
+                Not an actual game screenshot.
+                Example actions are non-interactive.
+            </figcaption>
+
+        </figure>
+
+    </section>
+
+    <!-- CHARACTER PROGRESSION -->
+
+    <section class="features-section" id="progression">
+
+        <div class="features-reading">
+
+            <p class="features-eyebrow">
+                02 &middot; CHARACTER PROGRESSION
+            </p>
+
+            <h2>Become Who You Choose</h2>
+
+            <p>
+                In Emberwolf, your identity is shaped
+                by your decisions, your experiences,
+                and the skills you choose to develop.
+            </p>
+
+            <p>
+                There are no predetermined character
+                classes and no traditional character
+                level or general experience pool.
+                Individual skills progress independently
+                through relevant activities.
+            </p>
+
+            <p>
+                Become a skilled warrior, a dedicated
+                artisan, an experienced explorer,
+                or a combination of many different
+                identities.
+            </p>
+
+        </div>
+
+        <div class="features-stat-grid">
+
+            <article class="features-card">
+
+                <p class="features-card-label">
+                    PROGRESSION
+                </p>
+
+                <h3>Individual Skill Levels</h3>
+
+                <p>
+                    Develop abilities independently
+                    through relevant activities,
+                    practice, and experience.
+                </p>
+
+            </article>
+
+            <article class="features-card">
+
+                <p class="features-card-label">
+                    COMBAT
+                </p>
+
+                <h3>Combat Level</h3>
+
+                <p>
+                    A calculated representation
+                    of your character's combat
+                    development.
+                </p>
+
+            </article>
+
+            <article class="features-card">
+
+                <p class="features-card-label">
+                    MASTERY
+                </p>
+
+                <h3>Total Skill Level</h3>
+
+                <p>
+                    A combined measure of your
+                    character's overall skill
+                    development.
+                </p>
+
+            </article>
+
+        </div>
+
+        <div class="features-section-heading">
+
+            <p class="features-eyebrow">
+                DISCOVER YOUR POTENTIAL
+            </p>
+
+            <h2>22 Planned Skills</h2>
+
+            <p>
+                Four skill categories.
+                Countless possibilities.
+            </p>
+
+        </div>
+
+        <div class="features-skill-grid">
+
+            <article class="features-skill-card">
+
+                <div class="features-skill-heading">
+                    <h3>Combat</h3>
+                    <span>06 Skills</span>
+                </div>
+
+                <ul>
+                    <li>Melee</li>
+                    <li>Archery</li>
+                    <li>Sorcery</li>
+                    <li>Defense</li>
+                    <li>Vitality</li>
+                    <li>Devotion</li>
+                </ul>
+
+            </article>
+
+            <article class="features-skill-card">
+
+                <div class="features-skill-heading">
+                    <h3>Gathering</h3>
+                    <span>05 Skills</span>
+                </div>
+
+                <ul>
+                    <li>Mining</li>
+                    <li>Woodcutting</li>
+                    <li>Fishing</li>
+                    <li>Herbalism</li>
+                    <li>Hunting</li>
+                </ul>
+
+            </article>
+
+            <article class="features-skill-card">
+
+                <div class="features-skill-heading">
+                    <h3>Crafting</h3>
+                    <span>07 Skills</span>
+                </div>
+
+                <ul>
+                    <li>Weaponsmithing</li>
+                    <li>Armorsmithing</li>
+                    <li>Tailoring</li>
+                    <li>Leatherworking</li>
+                    <li>Alchemy</li>
+                    <li>Cooking</li>
+                    <li>Woodworking</li>
+                </ul>
+
+            </article>
+
+            <article class="features-skill-card">
+
+                <div class="features-skill-heading">
+                    <h3>Utility</h3>
+                    <span>04 Skills</span>
+                </div>
+
+                <ul>
+                    <li>Thievery</li>
+                    <li>Survival</li>
+                    <li>Enchanting</li>
+                    <li>Construction</li>
+                </ul>
+
+            </article>
+
+        </div>
+
+        <p class="features-note features-centered">
+            The planned skill roster represents
+            Emberwolf's broader development vision.
+            Individual skills and content will be
+            introduced progressively.
+        </p>
+
+    </section>
+
+    <!-- COMBAT -->
+
+    <section class="features-section" id="combat">
+
+        <div class="features-reading">
+
+            <p class="features-eyebrow">
+                03 &middot; COMBAT
+            </p>
+
+            <h2>Every Encounter Matters</h2>
+
+            <p>
+                Emberwolf is designed around real-time,
+                command-driven combat where equipment,
+                abilities, resources, and tactical
+                decisions influence each encounter.
+            </p>
+
+            <p>
+                Fight with melee weapons, attack from
+                a distance, wield sorcery, or develop
+                defensive and supportive capabilities.
+                Your approach to combat is shaped by
+                the skills you develop and the
+                equipment you choose.
+            </p>
+
+            <p>
+                From individual encounters to challenging
+                group adventures, combat is intended
+                to reward preparation, adaptability,
+                and thoughtful decision-making.
+            </p>
+
+            <div class="features-tags">
+
+                <span>Real-Time Combat</span>
+                <span>Melee</span>
+                <span>Archery</span>
+                <span>Sorcery</span>
+                <span>Abilities</span>
+                <span>Equipment</span>
+                <span>Group Encounters</span>
+
+            </div>
+
+        </div>
+
+        <div class="features-detail-grid">
+
+            <article class="features-card">
+
+                <h3>Prepare for Battle</h3>
+
+                <p>
+                    Choose equipment, manage resources,
+                    and prepare for the challenges
+                    ahead.
+                </p>
+
+            </article>
+
+            <article class="features-card">
+
+                <h3>Fight Your Way</h3>
+
+                <p>
+                    Develop your preferred combat
+                    capabilities without being
+                    restricted to a fixed class.
+                </p>
+
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- PROFESSIONS -->
+
+    <section class="features-section" id="professions">
+
+        <div class="features-reading">
+
+            <p class="features-eyebrow">
+                04 &middot; PROFESSIONS &amp; CRAFTING
+            </p>
+
+            <h2>Master Your Craft</h2>
+
+            <p>
+                Not every adventurer is defined by
+                combat. Professions, gathering,
+                crafting, and discovery are intended
+                to provide meaningful paths of
+                character development.
+            </p>
+
+            <p>
+                Seek out profession masters, develop
+                practical skills, collect resources,
+                discover recipes, and create useful
+                equipment and supplies.
+            </p>
+
+        </div>
+
+        <div class="features-detail-grid">
+
+            <article class="features-card">
+                <span class="features-step">01</span>
+                <h3>Learn</h3>
+                <p>
+                    Discover professions and seek
+                    guidance from knowledgeable masters.
+                </p>
+            </article>
+
+            <article class="features-card">
+                <span class="features-step">02</span>
+                <h3>Gather</h3>
+                <p>
+                    Explore the world in search of
+                    materials, ingredients, and
+                    valuable resources.
+                </p>
+            </article>
+
+            <article class="features-card">
+                <span class="features-step">03</span>
+                <h3>Create</h3>
+                <p>
+                    Use recipes, materials, and
+                    crafting stations to produce
+                    equipment and supplies.
+                </p>
+            </article>
+
+            <article class="features-card">
+                <span class="features-step">04</span>
+                <h3>Master</h3>
+                <p>
+                    Improve your capabilities through
+                    dedication, discovery, and
+                    accumulated experience.
+                </p>
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- EXPLORATION -->
+
+    <section class="features-section" id="exploration">
+
+        <div class="features-reading">
+
+            <p class="features-eyebrow">
+                05 &middot; EXPLORATION
+            </p>
+
+            <h2>Beyond the Familiar</h2>
+
+            <p>
+                Vaelrath is a world of settlements,
+                wilderness, forgotten places,
+                dangerous encounters, and undiscovered
+                opportunities.
+            </p>
+
+            <p>
+                Venture beyond familiar roads.
+                Encounter inhabitants with stories
+                of their own. Discover resources,
+                hidden knowledge, and opportunities
+                for adventure.
+            </p>
+
+            <p>
+                Exploration is intended to be a
+                meaningful part of character growth,
+                whether you travel in search of
+                knowledge, danger, wealth, or discovery.
+            </p>
+
+            <div class="features-tags">
+                <span>Settlements</span>
+                <span>Wilderness</span>
+                <span>Travel</span>
+                <span>Discovery</span>
+                <span>Encounters</span>
+            </div>
+
+            <div class="features-actions left">
+
+                <a class="features-button secondary"
+                   href="world.html">
+                    Discover the World of Vaelrath
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ENVIRONMENTAL SIMULATION -->
+
+    <section class="features-section" id="environment">
+
+        <div class="features-reading">
+
+            <p class="features-eyebrow">
+                06 &middot; ENVIRONMENTAL SIMULATION
+            </p>
+
+            <h2>A World That Lives</h2>
+
+            <p>
+                The world of Vaelrath is envisioned
+                as more than a static collection
+                of locations.
+            </p>
+
+            <p>
+                Time passes. Weather changes.
+                Day gives way to night. Inhabitants
+                follow routines and respond to
+                the conditions around them.
+            </p>
+
+            <p>
+                Environmental conditions are intended
+                to influence atmosphere, opportunities,
+                encounters, and gameplay decisions.
+            </p>
+
+        </div>
+
+        <div class="features-stat-grid">
+
+            <article class="features-card">
+
+                <p class="features-card-label">TIME</p>
+
+                <h3>Day &amp; Night</h3>
+
+                <p>
+                    Experience a changing world
+                    as daylight fades and night
+                    descends over Vaelrath.
+                </p>
+
+            </article>
+
+            <article class="features-card">
+
+                <p class="features-card-label">WEATHER</p>
+
+                <h3>Dynamic Conditions</h3>
+
+                <p>
+                    Encounter changing weather
+                    and environmental conditions
+                    throughout your adventures.
+                </p>
+
+            </article>
+
+            <article class="features-card">
+
+                <p class="features-card-label">LIFE</p>
+
+                <h3>Living Inhabitants</h3>
+
+                <p>
+                    Discover inhabitants whose
+                    availability, routines, and
+                    activities change over time.
+                </p>
+
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- MULTIPLAYER -->
+
+    <section class="features-section" id="multiplayer">
+
+        <div class="features-reading">
+
+            <p class="features-eyebrow">
+                07 &middot; MULTIPLAYER
+            </p>
+
+            <h2>Adventure Together</h2>
+
+            <p>
+                Emberwolf is being built as a
+                persistent multiplayer role-playing
+                experience, where adventurers
+                share the world of Vaelrath.
+            </p>
+
+            <p>
+                Cooperate with fellow players,
+                overcome challenging encounters,
+                develop complementary skills,
+                and build lasting connections
+                through shared experiences.
+            </p>
+
+            <p>
+                Whether you prefer independent
+                exploration or cooperative
+                adventure, your story exists
+                within a greater shared world.
+            </p>
+
+            <div class="features-tags">
+
+                <span>Persistent World</span>
+                <span>Cooperative Adventures</span>
+                <span>Group Encounters</span>
+                <span>Player Interaction</span>
+                <span>Community</span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- LEGACY SYSTEM -->
+
+    <section class="features-section features-legacy"
+             id="legacy">
+
+        <div class="features-legacy-symbol"
+             aria-hidden="true">
+            &#9670;
+        </div>
+
+        <p class="features-eyebrow">
+            08 &middot; THE LEGACY SYSTEM
+        </p>
+
+        <h2>More Than One Lifetime</h2>
+
+        <p class="features-legacy-intro">
+            Every adventure is part of something greater.
+        </p>
+
+        <p>
+            Emberwolf's planned Legacy system
+            extends progression beyond the journey
+            of an individual character.
+        </p>
+
+        <p>
+            Through the experiences, achievements,
+            and development of your characters,
+            you contribute to an enduring
+            account-wide legacy.
+        </p>
+
+        <p>
+            Explore different paths, pursue new
+            identities, and build upon the journeys
+            that came before.
+        </p>
+
+        <div class="features-legacy-quote">
+            A world unwritten. A legacy unforged.
+        </div>
+
+    </section>
+
+    <!-- DEVELOPMENT NOTICE -->
+
+    <aside class="features-development-note">
+
+        <h2>An Evolving Experience</h2>
+
+        <p>
+            Emberwolf is currently in active development.
+            Features described on this page represent
+            our intended gameplay experience and are
+            subject to implementation, testing,
+            balancing, refinement, and staged release.
+        </p>
+
+        <p>
+            Not all planned features will be available
+            during initial playtesting.
+        </p>
+
+    </aside>
+
+    <!-- NEXT STEPS -->
+
+    <section class="features-section features-next">
+
+        <p class="features-eyebrow">
+            YOUR JOURNEY AWAITS
+        </p>
+
+        <h2>Discover What Awaits</h2>
+
+        <p>
+            Explore the world, follow development,
+            and become part of the Emberwolf community.
+        </p>
+
+        <div class="features-actions">
+
+            <a class="features-button primary"
+               href="world.html">
+                Explore Vaelrath
+            </a>
+
+            <a class="features-button secondary"
+               href="roadmap.html">
+                Development Roadmap
+            </a>
+
+        </div>
+
+        <div class="features-actions features-small-actions">
+
+            <a href="play.html">Game Availability</a>
+
+            <a href="https://discord.gg/ppr9PDQmcU">
+                Join the Community
+            </a>
+
+        </div>
+
+    </section>
+
+</main>
+
+    <footer class="ew-footer">
+
+    <div class="ew-footer-grid">
+
+        <div class="ew-footer-brand">
+            <a class="ew-footer-logo" href="index.html">
+                <span>EMBER</span>WOLF
+            </a>
+            <p class="ew-footer-tagline">
+                A world unwritten. A legacy unforged.
+            </p>
+        </div>
+
+        <div class="ew-footer-links">
+            <h2>Explore</h2>
+            <a href="index.html">Home</a>
+            <a href="about.html">The Game</a>
+            <a href="development.html">Development</a>
+        </div>
+
+        <div class="ew-footer-links">
+            <h2>Community</h2>
+            <a href="https://discord.gg/ppr9PDQmcU">
+                Official Discord
+            </a>
+            <a href="support.html">Founder Program</a>
+            <a href="https://ko-fi.com/emberwolfgame">
+                Support on Ko-fi
+            </a>
+        </div>
+
+    </div>
+
+    <div class="ew-footer-privacy">
+    <h2>Privacy &amp; External Services</h2>
+    <p>This website does not use its own advertising trackers or analytics cookies. GitHub Pages hosts this website. Discord and Ko-fi provide community and voluntary membership services and may process information under their own policies. Supporter information may be shared with Emberwolf through those services; public founder recognition is opt-in.</p>
+    <p><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy</a> &middot; <a href="https://discord.com/privacy">Discord Privacy</a> &middot; <a href="https://more.ko-fi.com/privacy">Ko-fi Privacy</a></p>
+</div>
+
+    <div class="ew-footer-bottom">
+        <p>&copy; 2026 Emberwolf. All rights reserved.</p>
+        <p>Independent game development.</p>
+    </div>
+
+</footer>
+
+    <script src="config.js"></script>
+    <script src="site.js"></script>
+<script src="navigation.js"></script></body>
+</html>

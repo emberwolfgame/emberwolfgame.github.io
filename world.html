@@ -1,0 +1,823 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; media-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; worker-src 'none'">
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+    <link rel="icon" href="assets/icon.webp">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="layout.css">
+<link rel="stylesheet" href="navigation.css"><link rel="stylesheet" href="world.css"><link rel="stylesheet" href="accessibility.css">
+
+
+
+
+
+    <title>The World of Vaelrath - Emberwolf</title>
+    <meta name="description" content="Discover Vaelrath, the dark fantasy world of Emberwolf, its six planned regions, starting settlement of Ashwick and living-world design.">
+    <link rel="canonical" href="https://emberwolfgame.github.io/world.html">
+
+    <meta property="og:title" content="The World of Vaelrath - Emberwolf">
+    <meta property="og:description" content="Discover Vaelrath, the dark fantasy world of Emberwolf, its six planned regions, starting settlement of Ashwick and living-world design.">
+    <meta property="og:url" content="https://emberwolfgame.github.io/world.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Emberwolf">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:image" content="https://emberwolfgame.github.io/assets/social/emberwolf-social.jpg">
+    <meta property="og:image:secure_url" content="https://emberwolfgame.github.io/assets/social/emberwolf-social.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Official Emberwolf branding. A world unwritten. A legacy unforged.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="The World of Vaelrath - Emberwolf">
+    <meta name="twitter:description" content="Discover Vaelrath, the dark fantasy world of Emberwolf, its six planned regions, starting settlement of Ashwick and living-world design.">
+    <meta name="twitter:image" content="https://emberwolfgame.github.io/assets/social/emberwolf-social.jpg">
+    <meta name="twitter:image:alt" content="Official Emberwolf branding. A world unwritten. A legacy unforged.">
+    <meta name="theme-color" content="#F4A261">
+<!-- BEGIN EW SEARCH DISCOVERY -->
+<script type="application/ld+json" id="ew-structured-data">
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "Organization",
+            "@id": "https://emberwolfgame.github.io/#development",
+            "name": "Emberwolf Development",
+            "url": "https://emberwolfgame.github.io/",
+            "sameAs": [
+                "https://ko-fi.com/emberwolfgame",
+                "https://discord.gg/ppr9PDQmcU"
+            ]
+        },
+        {
+            "@type": "WebSite",
+            "@id": "https://emberwolfgame.github.io/#website",
+            "url": "https://emberwolfgame.github.io/",
+            "name": "Emberwolf",
+            "inLanguage": "en-US",
+            "publisher": {
+                "@id": "https://emberwolfgame.github.io/#development"
+            }
+        },
+        {
+            "@type": "WebPage",
+            "@id": "https://emberwolfgame.github.io/world.html#webpage",
+            "url": "https://emberwolfgame.github.io/world.html",
+            "name": "The World of Vaelrath - Emberwolf",
+            "description": "Discover Vaelrath, the dark fantasy world of Emberwolf, its six planned regions, starting settlement of Ashwick and living-world design.",
+            "inLanguage": "en-US",
+            "isPartOf": {
+                "@id": "https://emberwolfgame.github.io/#website"
+            }
+        }
+    ]
+}
+</script>
+<!-- END EW SEARCH DISCOVERY -->
+</head>
+<body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="ew-header">
+    <div class="ew-brand-area">
+        <a class="ew-wordmark" href="index.html"
+           aria-label="Emberwolf home">
+            <span>EMBER</span>WOLF
+        </a>
+        <p class="ew-tagline">
+            A world unwritten. A legacy unforged.
+        </p>
+    </div>
+
+    <nav class="ew-navigation ew-navigation-v2"
+     aria-label="Main navigation">
+
+    <button class="ew-menu-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="ew-menu">
+        <span class="ew-menu-icon" aria-hidden="true">&#9776;</span>
+        Menu
+    </button>
+
+    <div class="ew-menu" id="ew-menu">
+
+        <a href="index.html">Home</a>
+
+        <details class="ew-dropdown">
+            <summary>The Game</summary>
+            <div class="ew-dropdown-panel">
+                <a href="about.html">About Emberwolf</a>
+                <a href="features.html">Gameplay Features</a>
+                <a href="world.html" aria-current="page">World &amp; Lore</a>
+            </div>
+        </details>
+
+        <details class="ew-dropdown">
+            <summary>Development</summary>
+            <div class="ew-dropdown-panel">
+                <a href="development.html">Development Overview</a>
+                <a href="news.html">Development News</a>
+                <a href="roadmap.html">Roadmap</a>
+                <a href="patch-notes.html">Patch Notes</a>
+            </div>
+        </details>
+
+        <details class="ew-dropdown">
+            <summary>Community</summary>
+            <div class="ew-dropdown-panel">
+                <a href="https://discord.gg/ppr9PDQmcU">Official Discord</a>
+                <a href="faq.html">Frequently Asked Questions</a>
+            </div>
+        </details>
+
+        <a href="media.html">Media</a>
+
+        <details class="ew-dropdown">
+            <summary>Support Us</summary>
+            <div class="ew-dropdown-panel">
+                <a href="support.html">Support Emberwolf</a>
+                <a href="founders.html">Founder Recognition</a>
+
+            </div>
+        </details>
+
+        <a class="ew-play-link" href="play.html">Play</a>
+
+    </div>
+
+</nav>
+</header>
+
+    <main id="main" class="ew-world" tabindex="-1">
+
+    <!-- HERO -->
+
+    <section class="world-hero">
+
+        <p class="world-eyebrow">
+            THE WORLD OF EMBERWOLF
+        </p>
+
+        <h1>VAELRATH</h1>
+
+        <p class="world-hero-tagline">
+            A world waiting to be written.
+        </p>
+
+        <p class="world-intro">
+            Ancient histories. Forgotten secrets.
+            Untamed wilderness. Beyond every familiar
+            road lies another story waiting to unfold.
+        </p>
+
+        <div class="world-ornament" aria-hidden="true">
+            <span></span>
+            <i></i>
+            <span></span>
+        </div>
+
+    </section>
+
+    <!-- PAGE NAVIGATION -->
+
+    <nav class="world-index"
+         aria-label="World and lore sections">
+
+        <a href="#overview">The World</a>
+        <a href="#ashwick">Ashwick</a>
+        <a href="#regions">The Six Regions</a>
+        <a href="#living-world">A Living World</a>
+        <a href="#chronicles">The Chronicles</a>
+
+    </nav>
+
+    <!-- WORLD INTRODUCTION -->
+
+    <section class="world-section" id="overview">
+
+        <div class="world-reading">
+
+            <p class="world-eyebrow">
+                A WORLD OF POSSIBILITIES
+            </p>
+
+            <h2>Beyond the Known Roads</h2>
+
+            <p>
+                Vaelrath is a dark fantasy world
+                of contrasting landscapes, isolated
+                settlements, ancient remnants,
+                and inhabitants with stories
+                of their own.
+            </p>
+
+            <p>
+                From familiar roads to forgotten
+                places, the world is designed to
+                reward curiosity, preparation,
+                and the desire to discover
+                what lies beyond.
+            </p>
+
+            <p>
+                Its mysteries are not intended
+                to be revealed all at once.
+                Knowledge is discovered through
+                exploration, conversation,
+                and experience.
+            </p>
+
+            <p>
+                Whether you seek adventure,
+                knowledge, mastery, or a place
+                to call home, Vaelrath is
+                intended to provide a world
+                in which you can forge
+                your own identity.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- STARTING SETTLEMENT -->
+
+    <section class="world-section" id="ashwick">
+
+        <div class="world-reading">
+
+            <p class="world-eyebrow">
+                WHERE YOUR STORY BEGINS
+            </p>
+
+            <h2 class="world-location-title">
+                Ashwick
+            </h2>
+
+            <p class="world-location-tagline">
+                The beginning of your journey.
+            </p>
+
+            <p>
+                Every great adventure begins somewhere.
+                Ashwick is the planned starting
+                settlement for new adventurers
+                entering Vaelrath.
+            </p>
+
+            <p>
+                It is intended to introduce players
+                to the world, its inhabitants,
+                fundamental gameplay systems,
+                and the opportunities that await
+                beyond their first steps.
+            </p>
+
+            <p>
+                Your journey is not defined
+                by where it begins, but by
+                the choices you make along
+                the way.
+            </p>
+
+            <blockquote class="world-narrative">
+
+                Beyond the familiar comforts of
+                Ashwick, the roads stretch toward
+                places unknown. What awaits is
+                yours to discover.
+
+            </blockquote>
+
+        </div>
+
+    </section>
+
+    <!-- REGIONS -->
+
+    <section class="world-section" id="regions">
+
+        <div class="world-section-heading">
+
+            <p class="world-eyebrow">
+                THE KNOWN WORLD
+            </p>
+
+            <h2>The Six Regions</h2>
+
+            <p>
+                Six distinct planned regions.
+                Each with its own identity,
+                environments, and opportunities
+                for discovery.
+            </p>
+
+        </div>
+
+        <div class="world-region-grid">
+
+            <article class="world-region">
+
+                <div class="world-region-top">
+                    <span class="world-region-symbol"
+                          aria-hidden="true">&#9670;</span>
+                    <span>REGION 01</span>
+                </div>
+
+                <h3>Hearthlands</h3>
+
+                <p class="world-region-tagline">
+                    The familiar comforts of civilization.
+                </p>
+
+                <p>
+                    Further discoveries await.
+                </p>
+
+            </article>
+
+            <article class="world-region">
+
+                <div class="world-region-top">
+                    <span class="world-region-symbol"
+                          aria-hidden="true">&#9670;</span>
+                    <span>REGION 02</span>
+                </div>
+
+                <h3>Blackwood Reach</h3>
+
+                <p class="world-region-tagline">
+                    Beyond the shadows of the woodland.
+                </p>
+
+                <p>
+                    Further discoveries await.
+                </p>
+
+            </article>
+
+            <article class="world-region">
+
+                <div class="world-region-top">
+                    <span class="world-region-symbol"
+                          aria-hidden="true">&#9670;</span>
+                    <span>REGION 03</span>
+                </div>
+
+                <h3>Ironfall Highlands</h3>
+
+                <p class="world-region-tagline">
+                    The rugged heights of Vaelrath.
+                </p>
+
+                <p>
+                    Further discoveries await.
+                </p>
+
+            </article>
+
+            <article class="world-region">
+
+                <div class="world-region-top">
+                    <span class="world-region-symbol"
+                          aria-hidden="true">&#9670;</span>
+                    <span>REGION 04</span>
+                </div>
+
+                <h3>Hollowfen</h3>
+
+                <p class="world-region-tagline">
+                    Mysteries beneath the still waters.
+                </p>
+
+                <p>
+                    Further discoveries await.
+                </p>
+
+            </article>
+
+            <article class="world-region">
+
+                <div class="world-region-top">
+                    <span class="world-region-symbol"
+                          aria-hidden="true">&#9670;</span>
+                    <span>REGION 05</span>
+                </div>
+
+                <h3>Cinderlands</h3>
+
+                <p class="world-region-tagline">
+                    A landscape shaped by fire and ash.
+                </p>
+
+                <p>
+                    Further discoveries await.
+                </p>
+
+            </article>
+
+            <article class="world-region">
+
+                <div class="world-region-top">
+                    <span class="world-region-symbol"
+                          aria-hidden="true">&#9670;</span>
+                    <span>REGION 06</span>
+                </div>
+
+                <h3>Forsaken North</h3>
+
+                <p class="world-region-tagline">
+                    Beyond the reach of familiar comforts.
+                </p>
+
+                <p>
+                    Further discoveries await.
+                </p>
+
+            </article>
+
+        </div>
+
+        <p class="world-note world-centered">
+            These regions represent the planned world
+            of Vaelrath. Regional content will be
+            introduced progressively throughout
+            development.
+        </p>
+
+    </section>
+
+    <!-- LIVING WORLD -->
+
+    <section class="world-section" id="living-world">
+
+        <div class="world-reading">
+
+            <p class="world-eyebrow">
+                A LIVING WORLD
+            </p>
+
+            <h2>Never Quite the Same</h2>
+
+            <p>
+                Daylight fades. Storms gather.
+                Inhabitants follow their own routines.
+                Vaelrath is envisioned as a world
+                that continues to evolve around
+                its adventurers.
+            </p>
+
+            <p>
+                Environmental conditions are intended
+                to shape more than the atmosphere.
+                They can influence opportunities,
+                encounters, availability, and
+                the decisions players make
+                throughout their journeys.
+            </p>
+
+        </div>
+
+        <div class="world-environment-grid">
+
+            <article class="world-card">
+
+                <span class="world-card-label">01</span>
+
+                <h3>Passing Time</h3>
+
+                <p>
+                    Experience the passage of time
+                    through changing daylight,
+                    nightfall, and the rhythm
+                    of daily life.
+                </p>
+
+            </article>
+
+            <article class="world-card">
+
+                <span class="world-card-label">02</span>
+
+                <h3>Changing Weather</h3>
+
+                <p>
+                    Encounter evolving weather
+                    and environmental conditions
+                    throughout your adventures.
+                </p>
+
+            </article>
+
+            <article class="world-card">
+
+                <span class="world-card-label">03</span>
+
+                <h3>Living Inhabitants</h3>
+
+                <p>
+                    Discover inhabitants whose
+                    activities, routines, and
+                    availability change over time.
+                </p>
+
+            </article>
+
+            <article class="world-card">
+
+                <span class="world-card-label">04</span>
+
+                <h3>Dynamic Encounters</h3>
+
+                <p>
+                    Experience opportunities
+                    and encounters influenced
+                    by the world around you.
+                </p>
+
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- LORE ENCYCLOPEDIA -->
+
+    <section class="world-section" id="chronicles">
+
+        <div class="world-section-heading">
+
+            <p class="world-eyebrow">
+                THE STORIES OF VAELRATH
+            </p>
+
+            <h2>The Chronicles of Vaelrath</h2>
+
+            <p class="world-chronicles-tagline">
+                History yet to be uncovered.
+            </p>
+
+            <p>
+                Discover the histories, peoples,
+                creatures, places, and mysteries
+                of Vaelrath through an expanding
+                collection of official lore.
+            </p>
+
+            <p class="world-note">
+                The Chronicles is a planned public
+                lore collection. Entries will be
+                published as they are approved
+                for public release.
+            </p>
+
+        </div>
+
+        <div class="world-chronicle-grid">
+
+            <article class="world-card">
+
+                <span class="world-card-label">ATLAS</span>
+
+                <h3>World Atlas</h3>
+
+                <p>
+                    Regions, settlements,
+                    landmarks, and notable
+                    places throughout Vaelrath.
+                </p>
+
+                <span class="world-entry-status">
+                    Future lore entries
+                </span>
+
+            </article>
+
+            <article class="world-card">
+
+                <span class="world-card-label">HISTORY</span>
+
+                <h3>Histories &amp; Legends</h3>
+
+                <p>
+                    Historical events, ancient
+                    stories, mythology, and
+                    enduring legends.
+                </p>
+
+                <span class="world-entry-status">
+                    Future lore entries
+                </span>
+
+            </article>
+
+            <article class="world-card">
+
+                <span class="world-card-label">CULTURE</span>
+
+                <h3>Factions &amp; Cultures</h3>
+
+                <p>
+                    Organizations, peoples,
+                    traditions, and identities
+                    that shape the world.
+                </p>
+
+                <span class="world-entry-status">
+                    Future lore entries
+                </span>
+
+            </article>
+
+            <article class="world-card">
+
+                <span class="world-card-label">CREATURES</span>
+
+                <h3>Bestiary</h3>
+
+                <p>
+                    Discover the creatures
+                    and inhabitants found
+                    throughout Vaelrath.
+                </p>
+
+                <span class="world-entry-status">
+                    Future lore entries
+                </span>
+
+            </article>
+
+            <article class="world-card">
+
+                <span class="world-card-label">RELICS</span>
+
+                <h3>Artifacts &amp; Relics</h3>
+
+                <p>
+                    Notable objects, forgotten
+                    treasures, and the stories
+                    surrounding their existence.
+                </p>
+
+                <span class="world-entry-status">
+                    Future lore entries
+                </span>
+
+            </article>
+
+            <article class="world-card">
+
+                <span class="world-card-label">PEOPLE</span>
+
+                <h3>Notable Figures</h3>
+
+                <p>
+                    Important individuals
+                    whose lives and actions
+                    help shape Vaelrath.
+                </p>
+
+                <span class="world-entry-status">
+                    Future lore entries
+                </span>
+
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- DEVELOPMENT NOTICE -->
+
+    <aside class="world-development-note">
+
+        <h2>A World in Development</h2>
+
+        <p>
+            Vaelrath is currently in development.
+            Regions, settlements, environmental
+            systems, inhabitants, and lore will
+            be introduced progressively.
+        </p>
+
+        <p>
+            Public lore is intentionally selective.
+            Some histories, secrets, and discoveries
+            are reserved for the actual gameplay
+            experience.
+        </p>
+
+    </aside>
+
+    <!-- CLOSING SECTION -->
+
+    <section class="world-section world-next">
+
+        <div class="world-ornament" aria-hidden="true">
+            <span></span>
+            <i></i>
+            <span></span>
+        </div>
+
+        <p class="world-eyebrow">
+            YOUR ADVENTURE AWAITS
+        </p>
+
+        <h2>The Next Chapter Is Yours</h2>
+
+        <p class="world-closing-tagline">
+            A world unwritten. A legacy unforged.
+        </p>
+
+        <p>
+            Follow development as the world
+            of Vaelrath takes shape.
+        </p>
+
+        <div class="world-actions">
+
+            <a class="world-button primary"
+               href="features.html">
+                Explore Gameplay
+            </a>
+
+            <a class="world-button secondary"
+               href="https://discord.gg/ppr9PDQmcU">
+                Join the Community
+            </a>
+
+        </div>
+
+        <div class="world-secondary-links">
+
+            <a href="roadmap.html">
+                Development Roadmap
+            </a>
+
+            <span aria-hidden="true">&middot;</span>
+
+            <a href="support.html">
+                Support Emberwolf
+            </a>
+
+        </div>
+
+    </section>
+
+</main>
+
+    <footer class="ew-footer">
+
+    <div class="ew-footer-grid">
+
+        <div class="ew-footer-brand">
+            <a class="ew-footer-logo" href="index.html">
+                <span>EMBER</span>WOLF
+            </a>
+            <p class="ew-footer-tagline">
+                A world unwritten. A legacy unforged.
+            </p>
+        </div>
+
+        <div class="ew-footer-links">
+            <h2>Explore</h2>
+            <a href="index.html">Home</a>
+            <a href="about.html">The Game</a>
+            <a href="development.html">Development</a>
+        </div>
+
+        <div class="ew-footer-links">
+            <h2>Community</h2>
+            <a href="https://discord.gg/ppr9PDQmcU">
+                Official Discord
+            </a>
+            <a href="support.html">Founder Program</a>
+            <a href="https://ko-fi.com/emberwolfgame">
+                Support on Ko-fi
+            </a>
+        </div>
+
+    </div>
+
+    <div class="ew-footer-privacy">
+    <h2>Privacy &amp; External Services</h2>
+    <p>This website does not use its own advertising trackers or analytics cookies. GitHub Pages hosts this website. Discord and Ko-fi provide community and voluntary membership services and may process information under their own policies. Supporter information may be shared with Emberwolf through those services; public founder recognition is opt-in.</p>
+    <p><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy</a> &middot; <a href="https://discord.com/privacy">Discord Privacy</a> &middot; <a href="https://more.ko-fi.com/privacy">Ko-fi Privacy</a></p>
+</div>
+
+    <div class="ew-footer-bottom">
+        <p>&copy; 2026 Emberwolf. All rights reserved.</p>
+        <p>Independent game development.</p>
+    </div>
+
+</footer>
+
+    <script src="config.js"></script>
+    <script src="site.js"></script>
+<script src="navigation.js"></script></body>
+</html>

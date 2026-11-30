@@ -1,0 +1,691 @@
+/* =========================================
+   EMBERWOLF OFFICIAL PATCH NOTES
+   ========================================= */
+
+.ew-patches {
+    --patch-orange: #F4A261;
+    --patch-ivory: #DEDAD6;
+    --patch-muted: #AAAAAA;
+    --patch-border: #292929;
+
+    display: block;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 32px;
+    color: var(--patch-ivory);
+    background: #000000;
+    box-sizing: border-box;
+}
+
+.ew-patches *,
+.ew-patches *::before,
+.ew-patches *::after {
+    box-sizing: border-box;
+}
+
+.ew-patches [hidden] {
+    display: none !important;
+}
+
+/* HERO */
+
+.ew-patches .patches-hero {
+    display: block;
+    padding: 96px 20px;
+    margin: 0;
+    border: 0;
+    background: transparent;
+    text-align: center;
+}
+
+.ew-patches .patches-eyebrow {
+    color: var(--patch-orange);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    line-height: 1.6;
+    margin: 0 0 24px;
+}
+
+.ew-patches .patches-hero h1 {
+    color: var(--patch-ivory);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(42px, 6vw, 78px);
+    font-weight: 400;
+    line-height: 1.14;
+    margin: 0 0 28px;
+}
+
+.ew-patches .patches-hero h1 span {
+    color: var(--patch-orange);
+}
+
+.ew-patches .patches-intro {
+    max-width: 680px;
+    margin: 0 auto;
+    color: var(--patch-muted);
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.ew-patches .patches-hero-note {
+    color: #999999;
+    font-size: 12px;
+    line-height: 1.7;
+    margin: 24px auto 0;
+}
+
+/* SECTIONS */
+
+.ew-patches .patches-section {
+    display: block;
+    padding: 76px 0;
+    margin: 0;
+    border: 0;
+    border-top: 1px solid var(--patch-border);
+    background: transparent;
+    scroll-margin-top: 24px;
+}
+
+.ew-patches .patches-section-heading {
+    max-width: 760px;
+    margin: 0 auto 40px;
+    text-align: center;
+}
+
+.ew-patches .patches-section h2 {
+    color: var(--patch-ivory);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(28px, 4vw, 44px);
+    font-weight: 400;
+    line-height: 1.2;
+    margin: 0 0 24px;
+}
+
+.ew-patches .patches-section p {
+    color: var(--patch-muted);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.ew-patches .patches-section .patches-eyebrow {
+    color: var(--patch-orange);
+    font-size: 11px;
+}
+
+/* AVAILABILITY */
+
+.ew-patches .patches-availability {
+    max-width: 900px;
+    padding: 40px;
+    margin: 0 auto;
+    background: #080808;
+    border: 1px solid #444444;
+    border-left: 3px solid var(--patch-orange);
+    border-radius: 4px;
+}
+
+.ew-patches .patches-status {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--patch-ivory);
+    font-size: 14px;
+    margin-bottom: 28px;
+}
+
+.ew-patches .patches-status-dot {
+    display: inline-block;
+    flex-shrink: 0;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--patch-orange);
+}
+
+.ew-patches .patches-availability-details {
+    margin: 0;
+    padding: 0;
+    border-top: 1px solid var(--patch-border);
+}
+
+.ew-patches .patches-availability-details > div {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: start;
+    gap: 16px;
+    padding: 18px 0;
+    border-bottom: 1px solid var(--patch-border);
+}
+
+.ew-patches .patches-availability-details dt,
+.ew-patches .patches-availability-details dd {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.ew-patches .patches-availability-details dt {
+    color: var(--patch-muted);
+}
+
+.ew-patches .patches-availability-details dd {
+    color: var(--patch-ivory);
+    text-align: right;
+}
+
+.ew-patches .patches-availability-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px 26px;
+    margin-top: 28px;
+}
+
+.ew-patches .patches-availability-links a {
+    color: var(--patch-orange);
+    font-size: 13px;
+    text-decoration: none;
+}
+
+/* SEARCH CONTROLS */
+
+.ew-patches .patches-controls {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 200px 180px;
+    max-width: 1000px;
+    margin: 0 auto 24px;
+    gap: 16px;
+}
+
+.ew-patches .patches-controls > div {
+    min-width: 0;
+}
+
+.ew-patches .patches-controls label {
+    display: block;
+    color: var(--patch-muted);
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+.ew-patches .patches-controls input,
+.ew-patches .patches-controls select {
+    display: block;
+    width: 100%;
+    min-height: 48px;
+    padding: 12px 14px;
+    border: 1px solid #444444;
+    border-radius: 4px;
+    background: #080808;
+    color: var(--patch-ivory);
+    color-scheme: dark;
+    font: inherit;
+    font-size: 14px;
+    box-shadow: none;
+}
+
+.ew-patches .patches-controls input::placeholder {
+    color: #999999;
+}
+
+.ew-patches .patches-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    max-width: 1000px;
+    margin: 0 auto 24px;
+}
+
+.ew-patches .patches-filter {
+    padding: 10px 14px;
+    border: 1px solid var(--patch-border);
+    border-radius: 3px;
+    background: transparent;
+    color: var(--patch-muted);
+    font: inherit;
+    font-size: 12px;
+    cursor: pointer;
+    box-shadow: none;
+}
+
+.ew-patches .patches-filter:hover,
+.ew-patches .patches-filter[aria-pressed="true"] {
+    color: var(--patch-orange);
+    border-color: var(--patch-orange);
+    background: #100C08;
+}
+
+.ew-patches .patches-results-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    max-width: 1000px;
+    margin: 0 auto 24px;
+    padding-top: 18px;
+    border-top: 1px solid var(--patch-border);
+}
+
+.ew-patches .patches-results-bar p {
+    color: #999999;
+    font-size: 12px;
+    margin: 0;
+}
+
+.ew-patches #patches-reset {
+    padding: 6px;
+    background: transparent;
+    border: 0;
+    color: var(--patch-orange);
+    font: inherit;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+/* RELEASE HISTORY */
+
+.ew-patches .patches-release-list {
+    display: grid;
+    gap: 18px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.ew-patches .patches-release-card {
+    display: block;
+    padding: 30px;
+    margin: 0;
+    border: 1px solid var(--patch-border);
+    border-radius: 4px;
+    background: #080808;
+    box-shadow: none;
+}
+
+.ew-patches .patches-release-card .patches-release-label {
+    color: var(--patch-orange);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin: 0 0 18px;
+}
+
+.ew-patches .patches-release-card h3 {
+    color: var(--patch-ivory);
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 400;
+    font-size: clamp(25px, 4vw, 34px);
+    line-height: 1.3;
+    margin: 0 0 12px;
+    overflow-wrap: anywhere;
+}
+
+.ew-patches .patches-release-card h3 a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.ew-patches .patches-release-card h3 a:hover {
+    color: var(--patch-orange);
+}
+
+.ew-patches .patches-release-card .patches-release-title {
+    color: var(--patch-ivory);
+    font-size: 17px;
+    margin: 0 0 18px;
+}
+
+.ew-patches .patches-release-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 20px;
+    color: #999999;
+    font-size: 12px;
+    margin-bottom: 22px;
+}
+
+.ew-patches .patches-release-card .patches-release-summary {
+    color: var(--patch-muted);
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0 0 24px;
+}
+
+.ew-patches .patches-release-card .patches-player-notice {
+    color: #E1BD75;
+    border-left: 2px solid #E1BD75;
+    background: #100D08;
+    padding: 14px 18px;
+    font-size: 13px;
+    margin: 0 0 24px;
+}
+
+.ew-patches .patches-read-link {
+    display: inline-block;
+    color: var(--patch-orange);
+    font-size: 13px;
+    text-decoration: none;
+    line-height: 1.7;
+}
+
+.ew-patches .patches-read-link:hover {
+    text-decoration: underline;
+}
+
+/* EMPTY STATE */
+
+.ew-patches .patches-empty {
+    padding: 54px 30px;
+    border: 1px solid var(--patch-border);
+    border-radius: 4px;
+    background: #080808;
+    text-align: center;
+    color: var(--patch-muted);
+}
+
+.ew-patches .patches-empty-symbol {
+    color: var(--patch-orange);
+    font-size: 28px;
+    margin: 0 0 24px;
+}
+
+.ew-patches .patches-empty h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(24px, 4vw, 32px);
+    font-weight: 400;
+    color: var(--patch-ivory);
+    line-height: 1.3;
+    margin: 0 0 20px;
+}
+
+.ew-patches .patches-empty p {
+    max-width: 580px;
+    margin: 0 auto 24px;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* UPDATE TYPES */
+
+.ew-patches .patches-type-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.ew-patches .patches-type-card {
+    display: block;
+    padding: 28px;
+    margin: 0;
+    background: #080808;
+    border: 1px solid var(--patch-border);
+    border-radius: 4px;
+    box-shadow: none;
+}
+
+.ew-patches .patches-type-card > span {
+    display: block;
+    color: var(--patch-orange);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 25px;
+    margin: 0 0 20px;
+}
+
+.ew-patches .patches-type-card h3 {
+    color: var(--patch-ivory);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 1.3;
+    margin: 0 0 16px;
+}
+
+.ew-patches .patches-type-card p {
+    font-size: 14px;
+    margin: 0;
+}
+
+/* DEVELOPMENT STAGES */
+
+.ew-patches .patches-stages {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.ew-patches .patches-stages > div {
+    display: grid;
+    grid-template-columns: 40px minmax(0, 180px) minmax(0, 1fr);
+    align-items: baseline;
+    gap: 18px;
+    padding: 24px 0;
+    border-bottom: 1px solid var(--patch-border);
+}
+
+.ew-patches .patches-stages > div > span {
+    color: var(--patch-orange);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 22px;
+}
+
+.ew-patches .patches-stages h3 {
+    color: var(--patch-ivory);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 1.4;
+    margin: 0;
+}
+
+.ew-patches .patches-stages p {
+    font-size: 14px;
+    margin: 0;
+}
+
+/* TRANSPARENCY NOTICE */
+
+.ew-patches .patches-notice {
+    max-width: 850px;
+    margin: 0 auto 60px;
+    padding: 28px;
+    border: 1px solid var(--patch-border);
+    border-left: 2px solid var(--patch-orange);
+    border-radius: 3px;
+    background: #080808;
+}
+
+.ew-patches .patches-notice h2 {
+    color: var(--patch-orange);
+    font-size: 17px;
+    font-weight: 600;
+    margin: 0 0 18px;
+}
+
+.ew-patches .patches-notice p {
+    color: var(--patch-muted);
+    font-size: 13px;
+    line-height: 1.8;
+    margin: 0 0 16px;
+}
+
+.ew-patches .patches-notice p:last-child {
+    margin-bottom: 0;
+}
+
+/* COMMUNITY ACTIONS */
+
+.ew-patches .patches-next {
+    text-align: center;
+}
+
+.ew-patches .patches-next > p {
+    max-width: 680px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.ew-patches .patches-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin: 32px auto 0;
+}
+
+.ew-patches .patches-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    padding: 14px 24px;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+    box-shadow: none;
+}
+
+.ew-patches .patches-button.primary {
+    background: var(--patch-orange);
+    border-color: var(--patch-orange);
+    color: #000000;
+}
+
+.ew-patches .patches-button.primary:hover {
+    background: var(--patch-ivory);
+    border-color: var(--patch-ivory);
+    color: #000000;
+}
+
+.ew-patches .patches-button.secondary {
+    background: transparent;
+    border-color: #444444;
+    color: var(--patch-ivory);
+}
+
+.ew-patches .patches-button.secondary:hover {
+    border-color: var(--patch-orange);
+    color: var(--patch-orange);
+}
+
+.ew-patches :is(a, button, input, select):focus-visible {
+    outline: 2px solid var(--patch-orange);
+    outline-offset: 4px;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+
+    .ew-patches {
+        padding: 0 24px;
+    }
+
+    .ew-patches .patches-hero {
+        padding: 76px 12px;
+    }
+
+    .ew-patches .patches-section {
+        padding: 60px 0;
+    }
+
+    .ew-patches .patches-controls {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .ew-patches .patches-controls > div:first-child {
+        grid-column: 1 / -1;
+    }
+
+    .ew-patches .patches-type-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 580px) {
+
+    .ew-patches {
+        padding: 0 16px;
+    }
+
+    .ew-patches .patches-hero {
+        padding: 60px 4px;
+    }
+
+    .ew-patches .patches-hero h1 {
+        font-size: clamp(32px, 9vw, 46px);
+    }
+
+    .ew-patches .patches-intro {
+        font-size: 16px;
+    }
+
+    .ew-patches .patches-eyebrow {
+        letter-spacing: 2px;
+    }
+
+    .ew-patches .patches-section {
+        padding: 48px 0;
+    }
+
+    .ew-patches .patches-availability,
+    .ew-patches .patches-release-card,
+    .ew-patches .patches-type-card {
+        padding: 24px;
+    }
+
+    .ew-patches .patches-availability-details > div {
+        grid-template-columns: 1fr;
+        gap: 6px;
+    }
+
+    .ew-patches .patches-availability-details dd {
+        text-align: left;
+    }
+
+    .ew-patches .patches-controls,
+    .ew-patches .patches-type-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .ew-patches .patches-filter {
+        padding: 9px 12px;
+        font-size: 11px;
+    }
+
+    .ew-patches .patches-empty {
+        padding: 36px 20px;
+    }
+
+    .ew-patches .patches-stages > div {
+        grid-template-columns: 30px minmax(0, 1fr);
+        gap: 8px 12px;
+    }
+
+    .ew-patches .patches-stages p {
+        grid-column: 2;
+    }
+
+    .ew-patches .patches-notice {
+        padding: 22px;
+        margin-bottom: 40px;
+    }
+
+    .ew-patches .patches-actions {
+        flex-direction: column;
+        max-width: 340px;
+    }
+
+    .ew-patches .patches-button {
+        width: 100%;
+    }
+}
