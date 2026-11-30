@@ -165,6 +165,33 @@ window.EMBERWOLF_MEDIA = {
                                     "Ko-fi"
                                 ],
                        "status":  "published"
+                   },
+                   {
+                       "id":  "emberwolf-phone-wallpaper-shadowed-wolf",
+                       "title":  "Emberwolf Phone Wallpaper - Shadowed Wolf",
+                       "description":  "Carry a piece of Vaelrath wherever you go with the official Emberwolf mobile wallpaper. Featuring the iconic Emberwolf emblem, an ember-orange crescent moon, and a shadowed landscape of mountains and pine forests, this design captures the mystery and atmosphere of our dark fantasy world.\n\nDesigned for mobile devices and available as a free download.\n\nA world unwritten. A legacy unforged.",
+                       "category":  "Promotional",
+                       "authenticity":  "Official Promotional Asset",
+                       "type":  "image",
+                       "source":  "assets/media/promotional/emberwolf-phone-wallpaper-shadowed-wolf.webp",
+                       "thumbnail":  "assets/media/thumbnails/emberwolf-phone-wallpaper-shadowed-wolf.webp",
+                       "date":  "2026-11-29",
+                       "updated":  null,
+                       "buildVersion":  "",
+                       "width":  941,
+                       "height":  1672,
+                       "alt":  "Official Emberwolf phone wallpaper featuring a shadowed wolf silhouette, an ivory wolf emblem framed by an ember-orange crescent, and a dark mountain and pine forest landscape.",
+                       "downloadable":  true,
+                       "featured":  true,
+                       "tags":  [
+                                    "Wallpaper",
+                                    "Mobile",
+                                    "Official",
+                                    "Branding",
+                                    "Dark Fantasy",
+                                    "Vaelrath"
+                                ],
+                       "status":  "published"
                    }
                ]
 };
